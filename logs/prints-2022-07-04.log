@@ -1,0 +1,6 @@
+16:14:47.880 [TestNG-tests-1] INFO  resources.base - Logout Successfull
+16:14:47.886 [AsyncHttpClient-1-2] TRACE io.netty.handler.codec.http.websocketx.WebSocket08FrameEncoder - Encoding WebSocket Frame opCode=8 length=26
+16:14:48.472 [TestNG-tests-1] INFO  resources.base - Window closed
+16:14:48.487 [TestNG-tests-4] INFO  resources.base - Window closed
+16:14:50.570 [TestNG-tests-2] INFO  resources.base - Logout Successfull
+16:14:50.570 [AsyncHttpClient-1-8] TRACE io.netty.handler.codec.http.websocketx.WebSocket08FrameEncoder - Encoding WebSocket Frame opCode=8 length=26

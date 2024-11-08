@@ -1,0 +1,114 @@
+package pageObjects;
+
+import java.util.List;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+
+public class FilterAndSortByPage {
+	public WebDriver driver;
+
+	By sessionFilter = By.xpath("//*[@id='dropdownFilter']");
+	By sessionFilterAllOptions = By.xpath("//*[@ng-class='sessionfilter.class']");
+	By sessionFilterOptionsAll = By.id("all");
+	By sessionFilterOptionsActive = By.xpath("//*[@id='active']");
+	By sessionFilterOptionsUpcoming = By.id("upcoming");
+	By sessionFilterOptionsClosed = By.id("closed");
+	By sessionFilterOptionsArchived = By.id("archived");
+
+	By sessionList = By.xpath("//div[@ng-show='$root.sessionlist.length > 0']");
+
+	By sortBy = By.className("selected-sort-icon");
+	By sortByCreated = By.xpath("//*[contains(text(),' created')]");
+	By sortByReference = By.xpath("//*[contains(text(),' Reference')]");
+	By sortByDuration = By.xpath("//*[contains(text(),' Duration')]");
+
+	By userAssignToFilter = By.id("userDropDown");
+	By userDeselectAllFilter = By.id("selectAllId");
+	By userNameList = By.xpath("//*[@id='userfilter']/ul/li");
+
+	// By userNameList =
+	// By.xpath("//*[@id='a1a146b3-983b-417f-bc19-0624382a2b23']/a");
+
+	By sessionSearchIcon = By.id("searchSessionId");
+	By sessionSearchField = By.id("generalSearch");
+	By sessionSearchX = By.xpath("//*[@id='searchSessionId']/div[1]/button");
+
+	public FilterAndSortByPage(WebDriver driver) { // TODO Auto-generated constructor stub
+
+		this.driver = driver;
+	}
+
+	public WebElement getSessionFilter() {
+		return driver.findElement(sessionFilter);
+	}
+
+	public List<WebElement> getSessionFilterAllOptions() {
+		return driver.findElements(sessionFilterAllOptions);
+	}
+
+	public WebElement getSessionFilterOptionsAll() {
+		return driver.findElement(sessionFilterOptionsAll);
+	}
+
+	public WebElement getSessionFilterOptionsActive() {
+		return driver.findElement(sessionFilterOptionsActive);
+	}
+
+	public WebElement getSessionFilterOptionsUpcoming() {
+		return driver.findElement(sessionFilterOptionsUpcoming);
+	}
+
+	public WebElement getSessionFilterOptionsClosed() {
+		return driver.findElement(sessionFilterOptionsClosed);
+	}
+
+	public WebElement getSessionFilterOptionsArchived() {
+		return driver.findElement(sessionFilterOptionsArchived);
+	}
+
+	public List<WebElement> getSessionList() {
+		return driver.findElements(sessionList);
+	}
+
+	public WebElement getSortBy() {
+		return driver.findElement(sortBy);
+	}
+
+	public WebElement getSortByCreated() {
+		return driver.findElement(sortByCreated);
+	}
+
+	public WebElement getSortByReference() {
+		return driver.findElement(sortByReference);
+	}
+
+	public WebElement getSortByDuration() {
+		return driver.findElement(sortByDuration);
+	}
+
+	public WebElement getUserAssignToFilter() {
+		return driver.findElement(userAssignToFilter);
+	}
+
+	public WebElement getUserDeselectAllFilter() {
+		return driver.findElement(userDeselectAllFilter);
+	}
+
+	public List<WebElement> getUserNameList() {
+		return driver.findElements(userNameList);
+	}
+
+	public WebElement getSessionSearchIcon() {
+		return driver.findElement(sessionSearchIcon);
+	}
+
+	public WebElement getSessionSearchField() {
+		return driver.findElement(sessionSearchField);
+	}
+
+	public WebElement getSessionSearchX() {
+		return driver.findElement(sessionSearchX);
+	}
+}

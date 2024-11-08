@@ -1,0 +1,7 @@
+17:09:20.864 [main] INFO  resources.base - Window maximized
+17:09:21.724 [AsyncHttpClient-1-7] TRACE io.netty.handler.codec.http.websocketx.WebSocket08FrameEncoder - Encoding WebSocket Frame opCode=8 length=26
+17:09:21.991 [main] INFO  resources.base - Window closed
+17:09:23.997 [main] INFO  resources.base - Driver is initialized
+17:09:29.006 [main] INFO  resources.base - Navigated to homepage
+17:09:29.278 [main] INFO  resources.base - Window maximized
+17:09:29.684 [AsyncHttpClient-1-2] TRACE io.netty.handler.codec.http.websocketx.WebSocket08FrameEncoder - Encoding WebSocket Frame opCode=8 length=26

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2022-07-12T19:29:43 IST" name="Default suite" finished-at="2022-07-12T19:31:11 IST" duration-ms="87654">
+    <groups>
+    </groups>
+    <test started-at="2022-07-12T19:29:43 IST" name="Default test" finished-at="2022-07-12T19:31:11 IST" duration-ms="87654">
+      <class name="Agent.HomePage">
+        <test-method is-config="true" signature="initializeAndLogin()[pri:0, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:29:43 IST" name="initializeAndLogin" finished-at="2022-07-12T19:29:59 IST" duration-ms="15759" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initializeAndLogin -->
+        <test-method signature="createSession()[pri:1, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:29:59 IST" name="createSession" finished-at="2022-07-12T19:30:00 IST" duration-ms="1325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createSession -->
+        <test-method signature="invite()[pri:2, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:30:00 IST" name="invite" finished-at="2022-07-12T19:30:05 IST" duration-ms="5459" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invite -->
+        <test-method signature="disconnectSession()[pri:3, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:30:06 IST" name="disconnectSession" finished-at="2022-07-12T19:30:56 IST" duration-ms="50258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- disconnectSession -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:30:56 IST" name="tearDown" finished-at="2022-07-12T19:31:11 IST" duration-ms="14771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Agent.HomePage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

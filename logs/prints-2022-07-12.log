@@ -1,0 +1,8 @@
+19:29:47.102 [main] INFO  resources.base - Driver is initialized
+19:29:58.569 [main] INFO  resources.base - Navigated to homepage
+19:29:58.712 [main] INFO  resources.base - Window maximized
+19:29:59.157 [main] INFO  resources.base - Login Successful
+19:30:00.119 [main] INFO  resources.base - New session created Successfully
+19:30:00.403 [main] INFO  resources.base - Reference added
+19:30:00.529 [main] INFO  resources.base - Invite pop-up shown
+19:31:10.738 [main] INFO  resources.base - Logout Successful

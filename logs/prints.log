@@ -1,0 +1,2 @@
+19:31:10.744 [AsyncHttpClient-1-4] TRACE io.netty.handler.codec.http.websocketx.WebSocket08FrameEncoder - Encoding WebSocket Frame opCode=8 length=26
+19:31:11.035 [main] INFO  resources.base - Window closed

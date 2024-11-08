@@ -1,0 +1,6 @@
+19:43:58.462 [TestNG-tests-1] INFO  resources.base - Window maximized
+19:43:58.636 [TestNG-tests-1] INFO  resources.base - Logout Successfull
+19:43:58.643 [AsyncHttpClient-1-2] TRACE io.netty.handler.codec.http.websocketx.WebSocket08FrameEncoder - Encoding WebSocket Frame opCode=8 length=26
+19:43:58.818 [TestNG-tests-4] INFO  resources.base - Window maximized
+19:43:58.926 [TestNG-tests-1] INFO  resources.base - Window closed
+19:44:08.262 [TestNG-tests-4] INFO  resources.base - Logout Successfull
