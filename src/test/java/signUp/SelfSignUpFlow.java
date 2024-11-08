@@ -98,7 +98,7 @@ public class SelfSignUpFlow extends base {
 			switch (header) {
 			// Case for Invalid email/ID
 			case "Invalid Email or User ID":
-				signUpPageO.getSignUpEmailInvalidHeaderDismissButton().click();
+				//[remove pop-up new follow ]signUpPageO.getSignUpEmailInvalidHeaderDismissButton().click();
 				emailSplit = email.split("@");
 				emailFinal = emailSplit[0] + "+" + i + "@" + emailSplit[1];
 				i++;

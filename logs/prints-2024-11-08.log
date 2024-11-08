@@ -1,0 +1,7 @@
+15:42:14.212 [main] INFO  resources.base - Navigated to forgot password flow
+15:42:16.266 [main] INFO  resources.base - Forgot password popUp validated
+15:42:16.458 [main] INFO  resources.base - Navigated back to Login page
+15:42:16.458 [main] INFO  resources.base - ***Validate Forgot password URL Ends***
+15:42:16.462 [main] INFO  resources.base - 
+15:42:16.462 [main] INFO  resources.base - ***Validate SignIn link starts here***
+15:42:29.194 [main] INFO  resources.base - SignIn link validated and logged IN

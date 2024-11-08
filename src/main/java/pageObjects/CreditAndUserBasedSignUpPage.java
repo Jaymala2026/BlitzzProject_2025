@@ -9,11 +9,37 @@ import org.openqa.selenium.WebElement;
 public class CreditAndUserBasedSignUpPage {
 	public WebDriver driver;
 
+//	By startFreeTrialEmail = By.id("email");
+//	By startFreeTrialEmailContinueButton = By.xpath("//div[@class='new-signup-white-box']/div[2]/form/div[2]/button");
+//	By mailinatorIDSearchField = By.id("inbox_field");
+//	By mailinatorIDEmailsReceived = By.xpath("//tr[@ng-repeat='email in emails']");
+//	By codeEnterBox = By.id("1");
+//	By firstName = By.name("firstname");
+//	By lastName = By.name("lastname");
+//	By password = By.name("upassword");
+//	By tncCheckBox = By.xpath("/html/body/div[6]/div[2]/div/div/div[2]/form/div/div[4]/label/span[1]");
+//	// By tncCheckBox = By.name("termscheckbox");
+//	By userInfoCompleteButton = By.xpath("/html/body/div[6]/div[2]/div/div/div[2]/form/div/div[5]/button");
+//	By companyName = By.name("companyname");
+//	By noOfInspections = By.name("noInspections");
+//	// By noOfEmployees = By.name("noEmployees");
+//	// By noOfEmployees =
+//	// By.xpath("/html/body/div[6]/div[2]/div/div/div[2]/form/div[1]/div[1]/div[1]/div[2]/div/input");
+//	By noOfEmployees = By.xpath("//input[@ng-model='$parent.noEmployees']");
+//	By domainURL = By.name("userCompany");
+//	By createMyAccount = By.xpath("/html/body/div[6]/div[2]/div/div/div[2]/form/div[1]/div[2]/button");
+//	By skipSendInvitation = By.className("flow-signin-btn");
+//	By closeViewTutorial = By.xpath("//*[@id='first-welcome-modal']/div/div/div[1]/button");
+//	// By closeViewtutorial = By.className("close");
+//	
+//	By accountSuccessfullyCreatedBackToLoginButton = By.xpath("/html/body/div[6]/div[2]/div[2]/div/div/div[2]/div[1]");
+//	By accountSuccessfullyCreatedContactUsButton = By.xpath("/html/body/div[6]/div[2]/div[2]/div/div/div[2]/div[2]");
+//	
 	By startFreeTrialEmail = By.id("email");
-	By startFreeTrialEmailContinueButton = By.xpath("//div[@class='new-signup-white-box']/div[2]/form/div[2]/button");
+	By startFreeTrialEmailContinueButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/div[2]/div/form/div[2]/div");
 	By mailinatorIDSearchField = By.id("inbox_field");
 	By mailinatorIDEmailsReceived = By.xpath("//tr[@ng-repeat='email in emails']");
-	By codeEnterBox = By.id("1");
+	By codeEnterBox = By.id("//div[@class='otp-frm']");
 	By firstName = By.name("firstname");
 	By lastName = By.name("lastname");
 	By password = By.name("upassword");

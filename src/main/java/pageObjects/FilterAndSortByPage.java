@@ -9,13 +9,13 @@ import org.openqa.selenium.WebElement;
 public class FilterAndSortByPage {
 	public WebDriver driver;
 
-	By sessionFilter = By.xpath("//*[@id='dropdownFilter']");
-	By sessionFilterAllOptions = By.xpath("//*[@ng-class='sessionfilter.class']");
-	By sessionFilterOptionsAll = By.id("all");
-	By sessionFilterOptionsActive = By.xpath("//*[@id='active']");
-	By sessionFilterOptionsUpcoming = By.id("upcoming");
-	By sessionFilterOptionsClosed = By.id("closed");
-	By sessionFilterOptionsArchived = By.id("archived");
+	By sessionFilter = By.xpath("session-status-filter");
+	By sessionFilterAllOptions = By.xpath("//*[@class='dropdown-menu show']");
+	By sessionFilterOptionsAll = By.xpath("//*[@class='filter-mark active']");
+	By sessionFilterOptionsActive = By.xpath("//*[@class='filter-mark active-mark']");
+	By sessionFilterOptionsUpcoming = By.xpath("//*[@class='filter-mark upcoming-mark']");
+	By sessionFilterOptionsClosed = By.xpath("//*[@class='filter-mark closed-mark']");
+	By sessionFilterOptionsArchived = By.xpath("//*[@class='filter-mark archived-mark']");
 
 	By sessionList = By.xpath("//div[@ng-show='$root.sessionlist.length > 0']");
 
@@ -34,6 +34,32 @@ public class FilterAndSortByPage {
 	By sessionSearchIcon = By.id("searchSessionId");
 	By sessionSearchField = By.id("generalSearch");
 	By sessionSearchX = By.xpath("//*[@id='searchSessionId']/div[1]/button");
+	
+//	By sessionFilter = By.xpath("//*[@id='dropdownFilter']");
+//	By sessionFilterAllOptions = By.xpath("//*[@ng-class='sessionfilter.class']");
+//	By sessionFilterOptionsAll = By.id("all");
+//	By sessionFilterOptionsActive = By.xpath("//*[@id='active']");
+//	By sessionFilterOptionsUpcoming = By.id("upcoming");
+//	By sessionFilterOptionsClosed = By.id("closed");
+//	By sessionFilterOptionsArchived = By.id("archived");
+//
+//	By sessionList = By.xpath("//div[@ng-show='$root.sessionlist.length > 0']");
+//
+//	By sortBy = By.className("selected-sort-icon");
+//	By sortByCreated = By.xpath("//*[contains(text(),' created')]");
+//	By sortByReference = By.xpath("//*[contains(text(),' Reference')]");
+//	By sortByDuration = By.xpath("//*[contains(text(),' Duration')]");
+//
+//	By userAssignToFilter = By.id("userDropDown");
+//	By userDeselectAllFilter = By.id("selectAllId");
+//	By userNameList = By.xpath("//*[@id='userfilter']/ul/li");
+//
+//	// By userNameList =
+//	// By.xpath("//*[@id='a1a146b3-983b-417f-bc19-0624382a2b23']/a");
+//
+//	By sessionSearchIcon = By.id("searchSessionId");
+//	By sessionSearchField = By.id("generalSearch");
+//	By sessionSearchX = By.xpath("//*[@id='searchSessionId']/div[1]/button");
 
 	public FilterAndSortByPage(WebDriver driver) { // TODO Auto-generated constructor stub
 

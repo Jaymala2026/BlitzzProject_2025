@@ -98,10 +98,10 @@ public class LoginScreen extends base {
 		System.out.println("Logs: ***Validate New Account Login Page Text***");
 
 		LoginScreenPage loginScreenPageO = new LoginScreenPage(driver);
-		Assert.assertEquals(loginScreenPageO.getNavBar().getText(), "Don't have an account yet?");
+		Assert.assertEquals(loginScreenPageO.getNavBar().getText(), "Don't have an account yet? Sign up");
 
-		log.info("Verification of New Account section Text as 'Don't have an account yet?'");
-		System.out.println("Logs: Verification of New Account section Text as 'Don't have an account yet?'");
+		log.info("Verification of New Account section Text as 'Don't have an account yet?  Sign up'");
+		System.out.println("Logs: Verification of New Account section Text as 'Don't have an account yet? Sign up'");
 
 		log.info("***Validate New Account Login Page Text Ends***");
 		System.out.println("Logs: ***Validate New Account Login Page Text Ends***");
@@ -218,17 +218,16 @@ public class LoginScreen extends base {
 		SignUpPage signUpPageO = new SignUpPage(driver);
 		
 		signUpPageO.getSignInForgotPassword().click();
-		
+		Thread.sleep(2000);
 		log.info("Navigated to forgot password flow");
 		System.out.println("Navigated to forgot password flow");
 		
-		Thread.sleep(2000);
-		Assert.assertTrue(signUpPageO.getForgotPasswordResetPopUp().isDisplayed());
-
-		log.info("Forgot password popUp validated");
-		System.out.println("Forgot password popUp validated");
 		
-		driver.navigate().back();
+		Assert.assertTrue(signUpPageO.getForgotPasswordResetPopUp().isDisplayed());
+		Thread.sleep(2000);
+		log.info("Forgot password popUp validated");
+		System.out.println("Forgot password popUp validated");	
+		//driver.navigate().back();
 		signUpPageO.getForgotPasswordResetPopUpCloseButton().click();
 		
 		log.info("Navigated back to Login page");

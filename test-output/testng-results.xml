@@ -1,33 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2022-07-12T19:29:43 IST" name="Default suite" finished-at="2022-07-12T19:31:11 IST" duration-ms="87654">
+  <suite started-at="2024-11-08T15:41:19 IST" name="Default suite" finished-at="2024-11-08T15:42:31 IST" duration-ms="71725">
     <groups>
     </groups>
-    <test started-at="2022-07-12T19:29:43 IST" name="Default test" finished-at="2022-07-12T19:31:11 IST" duration-ms="87654">
-      <class name="Agent.HomePage">
-        <test-method is-config="true" signature="initializeAndLogin()[pri:0, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:29:43 IST" name="initializeAndLogin" finished-at="2022-07-12T19:29:59 IST" duration-ms="15759" status="PASS">
+    <test started-at="2024-11-08T15:41:19 IST" name="Default test" finished-at="2024-11-08T15:42:31 IST" duration-ms="71725">
+      <class name="agent.LoginScreen">
+        <test-method is-config="true" signature="initialize_LoginScreen()[pri:0, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:19 IST" name="initialize_LoginScreen" finished-at="2024-11-08T15:41:32 IST" duration-ms="13349" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- initializeAndLogin -->
-        <test-method signature="createSession()[pri:1, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:29:59 IST" name="createSession" finished-at="2022-07-12T19:30:00 IST" duration-ms="1325" status="PASS">
+        </test-method> <!-- initialize_LoginScreen -->
+        <test-method signature="validateLoginPageTitle_LoginScreen()[pri:2000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:32 IST" name="validateLoginPageTitle_LoginScreen" finished-at="2024-11-08T15:41:36 IST" duration-ms="3421" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createSession -->
-        <test-method signature="invite()[pri:2, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:30:00 IST" name="invite" finished-at="2022-07-12T19:30:05 IST" duration-ms="5459" status="PASS">
+        </test-method> <!-- validateLoginPageTitle_LoginScreen -->
+        <test-method signature="validateLoginPageText_LoginScreen()[pri:4000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:36 IST" name="validateLoginPageText_LoginScreen" finished-at="2024-11-08T15:41:39 IST" duration-ms="3047" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- invite -->
-        <test-method signature="disconnectSession()[pri:3, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:30:06 IST" name="disconnectSession" finished-at="2022-07-12T19:30:56 IST" duration-ms="50258" status="PASS">
+        </test-method> <!-- validateLoginPageText_LoginScreen -->
+        <test-method signature="validateNewAccount_LoginScreen()[pri:6000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:39 IST" name="validateNewAccount_LoginScreen" finished-at="2024-11-08T15:41:39 IST" duration-ms="35" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- disconnectSession -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Agent.HomePage@56303b57]" started-at="2022-07-12T19:30:56 IST" name="tearDown" finished-at="2022-07-12T19:31:11 IST" duration-ms="14771" status="PASS">
+        </test-method> <!-- validateNewAccount_LoginScreen -->
+        <test-method signature="validateLanguageIcon_LoginScreen()[pri:8000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:39 IST" name="validateLanguageIcon_LoginScreen" finished-at="2024-11-08T15:41:39 IST" duration-ms="39" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- Agent.HomePage -->
+        </test-method> <!-- validateLanguageIcon_LoginScreen -->
+        <test-method signature="fetchAvailableLanguageList_LoginScreen()[pri:10000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:39 IST" name="fetchAvailableLanguageList_LoginScreen" finished-at="2024-11-08T15:41:59 IST" duration-ms="20255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchAvailableLanguageList_LoginScreen -->
+        <test-method signature="compareLanguageList_LoginScreen()[pri:12000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:41:59 IST" name="compareLanguageList_LoginScreen" finished-at="2024-11-08T15:42:09 IST" duration-ms="10040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- compareLanguageList_LoginScreen -->
+        <test-method signature="validateSignInButton_LoginScreen()[pri:14000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:42:09 IST" name="validateSignInButton_LoginScreen" finished-at="2024-11-08T15:42:09 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateSignInButton_LoginScreen -->
+        <test-method signature="validateSignUpURL_LoginScreen()[pri:16000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:42:09 IST" name="validateSignUpURL_LoginScreen" finished-at="2024-11-08T15:42:11 IST" duration-ms="2266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateSignUpURL_LoginScreen -->
+        <test-method signature="validateForgotPasswordURL_LoginScreen()[pri:18000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:42:11 IST" name="validateForgotPasswordURL_LoginScreen" finished-at="2024-11-08T15:42:16 IST" duration-ms="4460" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateForgotPasswordURL_LoginScreen -->
+        <test-method signature="validateSignInLink_LoginScreen()[pri:20000, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:42:16 IST" name="validateSignInLink_LoginScreen" finished-at="2024-11-08T15:42:29 IST" duration-ms="12935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateSignInLink_LoginScreen -->
+        <test-method is-config="true" signature="teardown_LoginScreen()[pri:0, instance:agent.LoginScreen@6e9319f]" started-at="2024-11-08T15:42:29 IST" name="teardown_LoginScreen" finished-at="2024-11-08T15:42:31 IST" duration-ms="1742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown_LoginScreen -->
+      </class> <!-- agent.LoginScreen -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

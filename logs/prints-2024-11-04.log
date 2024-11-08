@@ -1,0 +1,8 @@
+13:18:03.282 [main] INFO  resources.base - 
+13:18:03.285 [main] INFO  resources.base - ***Validate SignUp URL starts here***
+13:18:03.349 [main] INFO  resources.base - Navigated to SignUp flow
+13:18:05.389 [main] INFO  resources.base - URL validated
+13:18:05.415 [main] INFO  resources.base - Navigated back to Login page
+13:18:05.415 [main] INFO  resources.base - ***Validate SignUp URL Ends***
+13:18:05.420 [main] INFO  resources.base - 
+13:18:05.420 [main] INFO  resources.base - ***Validate Forgot password URL starts here***

@@ -86,16 +86,18 @@ public class CreditAndUserBased extends base {
 		System.out.println("Logs: Confirmation code generated");
 
 		List<WebElement> blitzzEmailElements = creditAndUserBasedSignUpPageO.getMailinatorIDEmailsReceived();
+		System.out.println("enter the for condition");
 		for (int i = 0; i < blitzzEmailElements.size(); i++) {
 			if (blitzzEmailElements.get(i).getText().contains("Blitzz")) {
 				element = blitzzEmailElements.get(i).getText();
-
+				
 				textSplit = element.split("Blitzz Blitzz confirmation code ");
 				textFinalSplit = textSplit[1].split(" ");
 
 				code = textFinalSplit[0];
 				i = blitzzEmailElements.size();
-			}
+				System.out.println("code print" + code);
+				}
 
 		}
 

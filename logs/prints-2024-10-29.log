@@ -1,0 +1,8 @@
+13:15:13.158 [main] INFO  resources.base - 
+13:15:13.162 [main] INFO  resources.base - ***Validate SignIn button starts here***
+13:15:13.201 [main] INFO  resources.base - SignIn button validated
+13:15:13.202 [main] INFO  resources.base - ***Validate SignIn button Ends***
+13:15:13.204 [main] INFO  resources.base - 
+13:15:13.204 [main] INFO  resources.base - ***Validate SignUp URL starts here***
+13:15:13.274 [main] INFO  resources.base - Navigated to SignUp flow
+13:15:15.299 [main] INFO  resources.base - URL validated

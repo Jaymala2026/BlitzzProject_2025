@@ -8,12 +8,19 @@ public class LogoutPage {
 
 	public WebDriver driver;
 
-	By moreMenu = By.className("kt-header__topbar-user");
-	By languageMoreButton = By.xpath("//*[@id='dropdownMenu1']");
-	By settingsMoreButton = By.xpath("//*[@id='languageContainer']/div/a[1]");
-	By reportsMoreButton = By.xpath("//*[@id='languageContainer']/div/a[2]");
-	By billingMoreButton = By.xpath("//*[@id='languageContainer']/div/a[3]");
-	By logout = By.partialLinkText("Sign out");
+//	By moreMenu = By.className("kt-header__topbar-user");
+//	By languageMoreButton = By.xpath("//*[@id='dropdownMenu1']");
+//	By settingsMoreButton = By.xpath("//*[@id='languageContainer']/div/a[1]");
+//	By reportsMoreButton = By.xpath("//*[@id='languageContainer']/div/a[2]");
+//	By billingMoreButton = By.xpath("//*[@id='languageContainer']/div/a[3]");
+//	By logout = By.partialLinkText("Sign out");
+	
+	By moreMenu = By.xpath("//div[@class='dropdown']");
+	By languageMoreButton = By.id("dropdownMenuButton1");
+	By settingsMoreButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div[2]/div/div/div/ul/li[2]/a/div/span[2]");
+	By reportsMoreButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div[2]/div/div/div/ul/li[3]/a/div/span[2]");
+	By billingMoreButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div[2]/div/div/div/ul/li[4]/a/div");
+	By logout = By.xpath("//div[@class='header-profile-dropdown']");
 
 	public LogoutPage(WebDriver driver) {
 		// TODO Auto-generated constructor stub

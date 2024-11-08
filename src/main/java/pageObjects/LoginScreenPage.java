@@ -10,10 +10,17 @@ public class LoginScreenPage {
 
 	public WebDriver driver;
 
+//	By signUp = By.cssSelector("a[href*='login']");
+//	By title = By.xpath("//*[@id='kt_login']/div/div/div/div/h3/span");
+//	By navBar = By.xpath("//*[@id='kt_login']/div/div/div/form/div[4]/span");
+	
+//	By languageButton = By.id("dropdownMenu1");
+//	By languageAll = By.xpath("//*[@id='style-1']/li");
+	
 	By signUp = By.cssSelector("a[href*='login']");
-	By title = By.xpath("//*[@id='kt_login']/div/div/div/div/h3/span");
-	By navBar = By.xpath("//*[@id='kt_login']/div/div/div/form/div[4]/span");
-	By languageButton = By.id("dropdownMenu1");
+	By title = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[1]/h3");
+	By navBar = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div[4]/div[1]");
+	By languageButton = By.id("dropdownMenuButton1");
 	By languageAll = By.xpath("//*[@id='style-1']/li");
 
 	public LoginScreenPage(WebDriver driver) {

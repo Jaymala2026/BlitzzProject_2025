@@ -75,9 +75,9 @@ public class base {
 		loginPageO.getPassword().sendKeys(prop.getProperty("password"));
 		loginPageO.getLogin().click();
 		Thread.sleep(8000);
-		if(loginPageO.getNPSContainer().isDisplayed()) {
-			loginPageO.getNPSContainerCloseButton().click();
-		}
+//		if(loginPageO.getNPSContainer().isDisplayed()) {
+//			loginPageO.getNPSContainerCloseButton().click();
+	//	}
 
 	}
 

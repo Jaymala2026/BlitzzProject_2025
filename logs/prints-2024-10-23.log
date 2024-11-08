@@ -1,0 +1,8 @@
+14:37:30.222 [main] INFO  resources.base - Driver is initialized
+14:37:35.679 [main] INFO  resources.base - Navigated to homepage
+14:37:35.690 [main] INFO  resources.base - Window maximized
+14:37:35.745 [main] INFO  resources.base - 
+14:37:35.745 [main] INFO  resources.base - ***Sign Up Flow Session***
+14:37:36.408 [main] INFO  resources.base - Clicked on SignUp
+14:37:39.419 [main] INFO  resources.base - Fetching Self SignUp email
+14:37:39.473 [main] INFO  resources.base - Clearing Email field
