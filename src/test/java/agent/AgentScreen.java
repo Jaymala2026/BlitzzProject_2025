@@ -62,7 +62,7 @@ public class AgentScreen extends base {
 
 	}
 
-//	@Test(priority = 2000)
+	@Test(priority = 2000)
 	public void verifyWelcomeText_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Verify Welcome text Starts here***");
@@ -72,7 +72,7 @@ public class AgentScreen extends base {
 		Thread.sleep(3000);
 		AgentScreenPage agentScreenPageO = new AgentScreenPage(driver);
 
-		Assert.assertEquals(agentScreenPageO.getWelcomeText().getText(), "Get started by creating a new session below");
+		Assert.assertEquals(agentScreenPageO.getWelcomeText().getText(), "Get started by creating a new session below.");
 
 		log.info("Welcome text verified");
 		System.out.println("Welcome text verified");
@@ -80,7 +80,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Verify Welcome text Ends***");
 	}
 
-//	@Test(priority = 4000)
+	@Test(priority = 4000)
 	public void verifyWhatsNew_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Verify What's New Starts here***");
@@ -101,7 +101,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Verify What's New Ends***");
 	}
 
-//	@Test(priority = 6000)
+@Test(priority = 6000)
 	public void fetchMoreButtonOptions_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Fetch more button Starts here***");
@@ -133,7 +133,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Fetch more button Ends***");
 	}
 
-//	@Test(priority = 8000)
+@Test(priority = 8000)
 	public void validateLanguageList_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate language list Starts here***");
@@ -157,7 +157,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate language list Ends***");
 	}
 
-//	@Test(priority = 10000)
+ @Test(priority = 10000)
 	public void validateSettingsURL_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate Settings URL Starts here***");
@@ -174,7 +174,7 @@ public class AgentScreen extends base {
 
 		for (int i = 0; i < sessionWindows.size(); i++) {
 			if (driver.switchTo().window(sessionWindows.get(i)).getTitle() == "Profile") {
-				Assert.assertTrue((driver.getCurrentUrl()).contains("editprofile/profile"));
+				Assert.assertTrue((driver.getCurrentUrl()).contains("settings/profile"));
 			}
 		}
 		driver.switchTo().window(sessionWindows.get(0));
@@ -185,7 +185,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate Settings URL Ends***");
 	}
 
-//	@Test(priority = 12000)
+@Test(priority = 12000)
 	public void validateReportURL_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate Reports URL Starts here***");
@@ -214,7 +214,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate Reports URL Ends***");
 	}
 
-//	@Test(priority = 14000)
+@Test(priority = 14000)
 	public void validateBillingURL_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate Billing URL Starts here***");
@@ -232,7 +232,7 @@ public class AgentScreen extends base {
 		Thread.sleep(2000);
 		for (int i = 0; i < sessionWindows.size(); i++) {
 			if (driver.switchTo().window(sessionWindows.get(i)).getTitle() == "Current Plan") {
-				Assert.assertTrue((driver.getCurrentUrl()).contains("billing/current"));
+				Assert.assertTrue((driver.getCurrentUrl()).contains("settings/billing/plan"));
 			}
 		}
 		driver.switchTo().window(sessionWindows.get(0));
@@ -241,7 +241,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate Billing URL Ends***");
 	}
 
-//	@Test(priority = 16000)
+@Test(priority = 16000)
 	public void createScheduledSession_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Create Scheduled Session Starts here***");

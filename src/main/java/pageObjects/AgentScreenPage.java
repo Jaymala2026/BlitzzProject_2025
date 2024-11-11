@@ -8,9 +8,10 @@ import org.openqa.selenium.WebElement;
 
 public class AgentScreenPage {
 	public WebDriver driver;
-	
-	By welcomeText = By.xpath("//*[@id='hideSessionDetails']/div/p");
-	By whatsNew = By.xpath("//*[@id='kt_header']/div[2]/div[1]/button/span");
+//	
+
+	By welcomeText = By.cssSelector("div[class='session-welcome-text'] p");
+	By whatsNew = By.xpath("//button[@data-testid='whatsNewButton']");
 	By whatsNewCloseButton = By.xpath("/html/body/div/div[1]/div[3]");
 	By whatsNewOutsideClick = By.id("beamerOverlay");
 	By languageList = By.xpath("//*[@id='style-1']");

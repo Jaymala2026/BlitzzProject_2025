@@ -7,6 +7,7 @@ import org.openqa.selenium.WebElement;
 public class SessionDataPage {
 	public WebDriver driver;
 
+//	
 	By sessionAllData = By.id("showSessionDetails");
 	By sessionDetailsTab = By.xpath("//*[@id='showSessionDetails']/div/div[3]/div/div/div[1]/ul/li[1]/a");
 	By sessionDetailsTabID = By.xpath("//*[@id='showSessionDetails']/div/div[1]");
