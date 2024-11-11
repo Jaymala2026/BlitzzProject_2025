@@ -6,10 +6,11 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
+
 public class FilterAndSortByPage {
 	public WebDriver driver;
 
-	By sessionFilter = By.xpath("session-status-filter");
+	By sessionFilter = By.xpath("//button[@id='session-status-filter']");
 	By sessionFilterAllOptions = By.xpath("//*[@class='dropdown-menu show']");
 	By sessionFilterOptionsAll = By.xpath("//*[@class='filter-mark active']");
 	By sessionFilterOptionsActive = By.xpath("//*[@class='filter-mark active-mark']");
@@ -19,21 +20,21 @@ public class FilterAndSortByPage {
 
 	By sessionList = By.xpath("//div[@ng-show='$root.sessionlist.length > 0']");
 
-	By sortBy = By.className("selected-sort-icon");
-	By sortByCreated = By.xpath("//*[contains(text(),' created')]");
-	By sortByReference = By.xpath("//*[contains(text(),' Reference')]");
-	By sortByDuration = By.xpath("//*[contains(text(),' Duration')]");
+	By sortBy = By.id("session-sorting-filter");
+	By sortByCreated = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='created']");
+	By sortByReference = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='Reference']");
+	By sortByDuration = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='Duration']");
 
-	By userAssignToFilter = By.id("userDropDown");
-	By userDeselectAllFilter = By.id("selectAllId");
+	By userAssignToFilter = By.xpath("//button[@id='session-user-filter']");
+	By userDeselectAllFilter = By.xpath("//label[normalize-space()='Select All']");
 	By userNameList = By.xpath("//*[@id='userfilter']/ul/li");
 
 	// By userNameList =
 	// By.xpath("//*[@id='a1a146b3-983b-417f-bc19-0624382a2b23']/a");
 
-	By sessionSearchIcon = By.id("searchSessionId");
-	By sessionSearchField = By.id("generalSearch");
-	By sessionSearchX = By.xpath("//*[@id='searchSessionId']/div[1]/button");
+	By sessionSearchIcon = By.xpath("//button[@class='btn session-search-btn']");
+	By sessionSearchField = By.id("session-search-autoFocus");
+	By sessionSearchX = By.xpath("//*[@class='session-search-box clearfix active']/div[1]/button");
 	
 //	By sessionFilter = By.xpath("//*[@id='dropdownFilter']");
 //	By sessionFilterAllOptions = By.xpath("//*[@ng-class='sessionfilter.class']");

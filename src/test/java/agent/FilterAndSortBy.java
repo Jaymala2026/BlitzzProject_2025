@@ -12,6 +12,8 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+
+
 import pageObjects.FilterAndSortByPage;
 import resources.base;
 
@@ -60,21 +62,24 @@ public class FilterAndSortBy extends base {
 
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
+		filterAndSortByPageO.getSessionFilter().click();
 		List<WebElement> sessionFilterOptions = filterAndSortByPageO.getSessionFilterAllOptions();
-
-		for (int i = 0; i < 5; i++) {
-			Thread.sleep(3000);
-			filterAndSortByPageO.getSessionFilter().click();
-
-			log.info("Session filter loads");
-			// System.out.println("Session filter loads");
-
-			Thread.sleep(2000);
-
+		
+		//System.out.println("***print the value*** " + sessionFilterOptions.size());
+		
+		
+		for (int i = 0; i <5;i++) {
+//			Thread.sleep(3000);
+//			log.info("Session filter loads");
+//		//System.out.println("***Session filter loads***");
+			System.out.print("***Filter DropDown Value "+ sessionFilterOptions.get(i).getText()+"***");
+//			
+//			Thread.sleep(2000);
+ 	
 			if (sessionFilterOptions.get(i).getText().equals("All")) {
 
 				log.info("Session Filter ALL: IN");
-				// System.out.println("Session Filter ALL: IN");
+				System.out.println("***Session Filter ALL: IN***");
 
 				Thread.sleep(2000);
 				filterAndSortByPageO.getSessionFilterOptionsAll().click();
@@ -87,7 +92,7 @@ public class FilterAndSortBy extends base {
 
 				System.out.println("Total number of Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ALL: OUT");
-				// System.out.println("Session Filter ALL: OUT");
+				System.out.println("***Session Filter ALL: OUT***");
 
 			}
 
@@ -252,11 +257,12 @@ public class FilterAndSortBy extends base {
 		log.info("***Search***");
 		System.out.println("");
 		System.out.println("***Search***");
-
+		
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
+		
 		filterAndSortByPageO.getUserAssignToFilter().click();
 		filterAndSortByPageO.getUserDeselectAllFilter().click();
-
+		System.out.println("***Search functionality***");
 		filterAndSortByPageO.getSessionSearchIcon().click();
 
 		if (prop.getProperty("sessionID").length() > 9) {
