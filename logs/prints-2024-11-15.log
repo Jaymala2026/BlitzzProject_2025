@@ -1,0 +1,7 @@
+15:39:19.068 [main] INFO  resources.base - Session Filter UPCOMING: IN
+15:41:00.722 [main] INFO  resources.base - UPCOMING Infinite Scroll Completed
+15:41:02.725 [main] INFO  resources.base - Session Filter UPCOMING: OUT
+15:41:05.733 [main] INFO  resources.base - Session filter loads
+15:42:02.994 [main] INFO  resources.base - Session Filter CLOSED: IN
+15:45:46.592 [main] INFO  resources.base - CLOSED Infinite Scroll Completed
+15:45:48.605 [main] INFO  resources.base - Session Filter CLOSED: OUT

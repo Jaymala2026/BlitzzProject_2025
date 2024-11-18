@@ -12,13 +12,13 @@ public class FilterAndSortByPage {
 
 	By sessionFilter = By.xpath("//button[@id='session-status-filter']");
 	By sessionFilterAllOptions = By.xpath("//*[@class='dropdown-menu show']");
-	By sessionFilterOptionsAll = By.xpath("//*[@class='filter-mark active']");
-	By sessionFilterOptionsActive = By.xpath("//*[@class='filter-mark active-mark']");
-	By sessionFilterOptionsUpcoming = By.xpath("//*[@class='filter-mark upcoming-mark']");
-	By sessionFilterOptionsClosed = By.xpath("//*[@class='filter-mark closed-mark']");
-	By sessionFilterOptionsArchived = By.xpath("//*[@class='filter-mark archived-mark']");
+	By sessionFilterOptionsAll = By.xpath("//a[normalize-space()='All']");
+	By sessionFilterOptionsActive = By.xpath("//a[normalize-space()='Active']");
+	By sessionFilterOptionsUpcoming = By.xpath("(//a[normalize-space()='Upcoming'])[1]");
+	By sessionFilterOptionsClosed = By.xpath("(//a[normalize-space()='Closed'])[1]");
+	By sessionFilterOptionsArchived = By.xpath("(//a[normalize-space()='Closed'])[1]");
 
-	By sessionList = By.xpath("//div[@ng-show='$root.sessionlist.length > 0']");
+	By sessionList = By.xpath("(//div[@class='session-list-box'])");
 
 	By sortBy = By.id("session-sorting-filter");
 	By sortByCreated = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='created']");
@@ -27,7 +27,7 @@ public class FilterAndSortByPage {
 
 	By userAssignToFilter = By.xpath("//button[@id='session-user-filter']");
 	By userDeselectAllFilter = By.xpath("//label[normalize-space()='Select All']");
-	By userNameList = By.xpath("//*[@id='userfilter']/ul/li");
+	By userNameList = By.xpath("//div[@class='dropdown-menu user-filter-dropdown-menu show']");
 
 	// By userNameList =
 	// By.xpath("//*[@id='a1a146b3-983b-417f-bc19-0624382a2b23']/a");

@@ -5,7 +5,7 @@
     <classes>
       <class name="agent.FilterAndSortBy">
         <methods>
-          <include name="sessionFilter_FilterAndSortBy"/>
+          <include name="assignedTo_FilterAndSortBy"/>
           <include name="tearDown_FilterAndSortBy"/>
           <include name="initializeAndLogin_FilterAndSortBy"/>
         </methods>

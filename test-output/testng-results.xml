@@ -2,20 +2,20 @@
 <testng-results ignored="3" total="4" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-11-11T17:48:21 IST" name="Default suite" finished-at="2024-11-11T17:50:44 IST" duration-ms="143077">
+  <suite started-at="2024-11-18T15:21:44 IST" name="Default suite" finished-at="2024-11-18T15:22:16 IST" duration-ms="32007">
     <groups>
     </groups>
-    <test started-at="2024-11-11T17:48:21 IST" name="Default test" finished-at="2024-11-11T17:50:44 IST" duration-ms="143077">
+    <test started-at="2024-11-18T15:21:44 IST" name="Default test" finished-at="2024-11-18T15:22:16 IST" duration-ms="32007">
       <class name="agent.FilterAndSortBy">
-        <test-method is-config="true" signature="initializeAndLogin_FilterAndSortBy()[pri:0, instance:agent.FilterAndSortBy@7de0c6ae]" started-at="2024-11-11T17:48:21 IST" name="initializeAndLogin_FilterAndSortBy" finished-at="2024-11-11T17:48:49 IST" duration-ms="28002" status="PASS">
+        <test-method is-config="true" signature="initializeAndLogin_FilterAndSortBy()[pri:0, instance:agent.FilterAndSortBy@7de0c6ae]" started-at="2024-11-18T15:21:44 IST" name="initializeAndLogin_FilterAndSortBy" finished-at="2024-11-18T15:22:07 IST" duration-ms="23770" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeAndLogin_FilterAndSortBy -->
-        <test-method signature="sessionFilter_FilterAndSortBy()[pri:2, instance:agent.FilterAndSortBy@7de0c6ae]" started-at="2024-11-11T17:48:49 IST" name="sessionFilter_FilterAndSortBy" finished-at="2024-11-11T17:50:43 IST" duration-ms="114325" status="PASS">
+        <test-method signature="search_FilterAndSortBy()[pri:8, instance:agent.FilterAndSortBy@7de0c6ae]" started-at="2024-11-18T15:22:07 IST" name="search_FilterAndSortBy" finished-at="2024-11-18T15:22:15 IST" duration-ms="7751" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- sessionFilter_FilterAndSortBy -->
-        <test-method is-config="true" signature="tearDown_FilterAndSortBy()[pri:0, instance:agent.FilterAndSortBy@7de0c6ae]" started-at="2024-11-11T17:50:43 IST" name="tearDown_FilterAndSortBy" finished-at="2024-11-11T17:50:44 IST" duration-ms="708" status="PASS">
+        </test-method> <!-- search_FilterAndSortBy -->
+        <test-method is-config="true" signature="tearDown_FilterAndSortBy()[pri:0, instance:agent.FilterAndSortBy@7de0c6ae]" started-at="2024-11-18T15:22:15 IST" name="tearDown_FilterAndSortBy" finished-at="2024-11-18T15:22:16 IST" duration-ms="453" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown_FilterAndSortBy -->

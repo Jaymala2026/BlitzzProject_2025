@@ -1,0 +1,8 @@
+02:17:44.229 [main] INFO  resources.base - ***Driver is initialized***
+02:17:49.647 [main] INFO  resources.base - Navigated to homepage
+02:17:49.662 [main] INFO  resources.base - Window maximized
+02:17:52.570 [main] INFO  resources.base - Login Successful
+02:17:52.570 [main] INFO  resources.base - ***Driver initialization ends***
+02:17:52.601 [main] INFO  resources.base - 
+02:17:52.601 [main] INFO  resources.base - ***Session Filter starts***
+02:17:55.749 [main] INFO  resources.base - Session filter loads

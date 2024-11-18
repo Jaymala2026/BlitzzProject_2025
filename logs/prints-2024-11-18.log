@@ -1,0 +1,8 @@
+15:21:46.230 [main] INFO  resources.base - ***Driver is initialized***
+15:21:52.032 [main] INFO  resources.base - Navigated to homepage
+15:21:52.058 [main] INFO  resources.base - Window maximized
+15:22:07.945 [main] INFO  resources.base - Login Successful
+15:22:07.946 [main] INFO  resources.base - ***Driver initialization ends***
+15:22:07.976 [main] INFO  resources.base - 
+15:22:07.976 [main] INFO  resources.base - ***Search***
+15:22:10.655 [main] INFO  resources.base - I have completed searching after formatting sessionID

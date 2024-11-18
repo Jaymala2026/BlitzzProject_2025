@@ -13,7 +13,6 @@ import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 
-
 import pageObjects.FilterAndSortByPage;
 import resources.base;
 
@@ -64,114 +63,117 @@ public class FilterAndSortBy extends base {
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		filterAndSortByPageO.getSessionFilter().click();
 		List<WebElement> sessionFilterOptions = filterAndSortByPageO.getSessionFilterAllOptions();
-		
-		//System.out.println("***print the value*** " + sessionFilterOptions.size());
-		
-		
-		for (int i = 0; i <5;i++) {
-//			Thread.sleep(3000);
-//			log.info("Session filter loads");
-//		//System.out.println("***Session filter loads***");
-			System.out.print("***Filter DropDown Value "+ sessionFilterOptions.get(i).getText()+"***");
-//			
-//			Thread.sleep(2000);
- 	
-			if (sessionFilterOptions.get(i).getText().equals("All")) {
+
+		String[] dropDownValues = sessionFilterOptions.get(0).getText().split("\n");
+
+		for (int i = 0; i < dropDownValues.length; i++) {
+			Thread.sleep(3000);
+			log.info("Session filter loads");
+			System.out.println("***Session filter loads***");
+		//	filterAndSortByPageO.getSessionFilter().click();
+
+			Thread.sleep(2000);
+
+			if (dropDownValues[i].equals("All")) {
 
 				log.info("Session Filter ALL: IN");
 				System.out.println("***Session Filter ALL: IN***");
 
 				Thread.sleep(2000);
+			//	filterAndSortByPageO.getSessionFilter().click();
+				System.out.println("***Open Session Filter***");
 				filterAndSortByPageO.getSessionFilterOptionsAll().click();
 				infiniteScroll();
 
 				log.info("ALL Infinite Scroll Completed");
-				// System.out.println("ALL Infinite Scroll Completed");
+				System.out.println("ALL Infinite Scroll Completed");
 
 				Thread.sleep(2000);
 
-				System.out.println("Total number of Sessions = " + filterAndSortByPageO.getSessionList().size());
+				//System.out.println("Total number of Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ALL: OUT");
 				System.out.println("***Session Filter ALL: OUT***");
 
 			}
 
-			if (sessionFilterOptions.get(i).getText().equals("Active")) {
+			if (dropDownValues[i].equals("Active")) {
 
 				log.info("Session Filter ACTIVE: IN");
-				// System.out.println("Session Filter ACTIVE: IN");
+				System.out.println("Session Filter ACTIVE: IN");
 
-				Thread.sleep(2000);
+				Thread.sleep(8000);
+				filterAndSortByPageO.getSessionFilter().click();
 				filterAndSortByPageO.getSessionFilterOptionsActive().click();
 				infiniteScroll();
 
 				log.info("ACTIVE Infinite Scroll Completed");
-				// System.out.println("ACTIVE Infinite Scroll Completed");
+				System.out.println("ACTIVE Infinite Scroll Completed");
 
 				Thread.sleep(2000);
 
-				System.out.println("Total number of Active Sessions = " + filterAndSortByPageO.getSessionList().size());
+				//System.out.println("Total number of Active Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ACTIVE: OUT");
-				// System.out.println("Session Filter ACTIVE: OUT");
+				System.out.println("Session Filter ACTIVE: OUT");
 			}
 
-			if (sessionFilterOptions.get(i).getText().equals("Upcoming")) {
+			if (dropDownValues[i].equals("Upcoming")) {
 
-				// System.out.println("Session Filter UPCOMING: IN");
+				System.out.println("Session Filter UPCOMING: IN");
 				log.info("Session Filter UPCOMING: IN");
 
-				Thread.sleep(2000);
+				Thread.sleep(8000);
+				filterAndSortByPageO.getSessionFilter().click();
 				filterAndSortByPageO.getSessionFilterOptionsUpcoming().click();
 				infiniteScroll();
 
 				log.info("UPCOMING Infinite Scroll Completed");
-				// System.out.println("UPCOMING Infinite Scroll Completed");
+				System.out.println("UPCOMING Infinite Scroll Completed");
 
 				Thread.sleep(2000);
 
-				System.out
-						.println("Total number of Upcoming Sessions = " + filterAndSortByPageO.getSessionList().size());
+				//System.out.println("Total number of Upcoming Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter UPCOMING: OUT");
 				// System.out.println("Session Filter UPCOMING: OUT");
 			}
 
-			if (sessionFilterOptions.get(i).getText().equals("Closed")) {
+			if (dropDownValues[i].equals("Closed")) {
 
 				log.info("Session Filter CLOSED: IN");
-				// System.out.println("Session Filter CLOSED: IN");
+				System.out.println("Session Filter CLOSED: IN");
 
-				Thread.sleep(2000);
+				Thread.sleep(8000);
+				filterAndSortByPageO.getSessionFilter().click();
 				filterAndSortByPageO.getSessionFilterOptionsClosed().click();
 				infiniteScroll();
 
 				log.info("CLOSED Infinite Scroll Completed");
-				// System.out.println("CLOSED Infinite Scroll Completed");
+				System.out.println("CLOSED Infinite Scroll Completed");
 
 				Thread.sleep(2000);
 
-				System.out.println("Total number of Closed Sessions = " + filterAndSortByPageO.getSessionList().size());
+				//System.out.println("Total number of Closed Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter CLOSED: OUT");
-				// System.out.println("Session Filter CLOSED: OUT");
+				System.out.println("Session Filter CLOSED: OUT");
 			}
 
-			if (sessionFilterOptions.get(i).getText().equals("Archived")) {
+			if (dropDownValues[i].equals("Archived")) {
 
 				log.info("Session Filter ARCHIVED: IN");
-				// System.out.println("Session Filter ARCHIVED: IN");
+				System.out.println("Session Filter ARCHIVED: IN");
 
-				Thread.sleep(2000);
+				Thread.sleep(8000);
+				filterAndSortByPageO.getSessionFilter().click();
 				filterAndSortByPageO.getSessionFilterOptionsArchived().click();
 				infiniteScroll();
 
 				log.info("ARCHIVED Infinite Scroll Completed");
-				// System.out.println("ARCHIVED Infinite Scroll Completed");
+				 System.out.println("ARCHIVED Infinite Scroll Completed");
 
 				Thread.sleep(2000);
 
-				System.out
-						.println("Total number of Archived Sessions = " + filterAndSortByPageO.getSessionList().size());
+				//System.out.println("Total number of Archived Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ARCHIVED: OUT");
-				// System.out.println("Session Filter ARCHIVED: OUT");
+				System.out.println("Session Filter ARCHIVED: OUT");
 			}
 
 		}
@@ -223,7 +225,8 @@ public class FilterAndSortBy extends base {
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		filterAndSortByPageO.getUserAssignToFilter().click();
 		Thread.sleep(2000);
-		filterAndSortByPageO.getUserNameList().get(1).click();
+
+		filterAndSortByPageO.getUserNameList().get(0).click();
 		filterAndSortByPageO.getUserAssignToFilter().click();
 		Thread.sleep(2000);
 		// System.out.println(fs.getUserNameList().get(0).getText() + ", "+
@@ -257,9 +260,9 @@ public class FilterAndSortBy extends base {
 		log.info("***Search***");
 		System.out.println("");
 		System.out.println("***Search***");
-		
+
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
-		
+
 		filterAndSortByPageO.getUserAssignToFilter().click();
 		filterAndSortByPageO.getUserDeselectAllFilter().click();
 		System.out.println("***Search functionality***");

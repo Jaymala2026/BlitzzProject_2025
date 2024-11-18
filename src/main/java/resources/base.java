@@ -73,11 +73,12 @@ public class base {
 
 		loginPageO.getEmail().sendKeys(prop.getProperty("email"));
 		loginPageO.getPassword().sendKeys(prop.getProperty("password"));
+		Thread.sleep(2000);
 		loginPageO.getLogin().click();
-		Thread.sleep(8000);
+		
 //		if(loginPageO.getNPSContainer().isDisplayed()) {
 //			loginPageO.getNPSContainerCloseButton().click();
-	//	}
+		// }
 
 	}
 
@@ -92,18 +93,21 @@ public class base {
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		Actions action = new Actions(driver);
 		int count = filterAndSortByPageO.getSessionList().size();
+		if (filterAndSortByPageO.getSessionList().size() == 0) {
+			
+		} else {
+			Thread.sleep(2000);
+			for (int j = 1; j <= count; j++) {
+				j = count;
 
-		Thread.sleep(4000);
-		for (int j = 1; j <= count; j++) {
-			j = count;
-
-			Thread.sleep(4000);
-			filterAndSortByPageO.getSessionList().get(j - 1).click();
-			Thread.sleep(4000);
-			action.sendKeys(Keys.ARROW_DOWN).build().perform();
-			action.sendKeys(Keys.ARROW_DOWN).build().perform();
-			Thread.sleep(4000);
-			count = filterAndSortByPageO.getSessionList().size();
+				Thread.sleep(4000);
+				filterAndSortByPageO.getSessionList().get(j - 1).click();
+				Thread.sleep(4000);
+				action.sendKeys(Keys.ARROW_DOWN).build().perform();
+				action.sendKeys(Keys.ARROW_DOWN).build().perform();
+				Thread.sleep(4000);
+				count = filterAndSortByPageO.getSessionList().size();
+			}
 		}
 	}
 
