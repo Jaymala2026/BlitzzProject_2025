@@ -1,4 +1,8 @@
-17:32:32.585 [main] INFO  resources.base - Logout Successful
-17:32:33.066 [main] INFO  resources.base - Window closed
-17:32:33.066 [main] INFO  resources.base - 
-17:32:33.066 [main] INFO  resources.base - ***Agent Screen Ends here***
+18:21:39.736 [main] INFO  resources.base - All Closed Session list shown
+18:21:50.200 [main] INFO  resources.base - First session is clicked
+18:22:13.584 [main] INFO  resources.base - Session ID fetched
+18:25:55.552 [main] INFO  resources.base - ***Archive Session Ends***
+18:25:56.335 [main] INFO  resources.base - Logout Successful
+18:25:56.708 [main] INFO  resources.base - Window closed
+18:25:56.708 [main] INFO  resources.base - 
+18:25:56.708 [main] INFO  resources.base - ***Agent Screen Ends here***

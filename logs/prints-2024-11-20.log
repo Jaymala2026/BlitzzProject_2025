@@ -1,8 +1,8 @@
-17:32:07.319 [main] INFO  resources.base - ***Driver is initialized***
-17:32:16.691 [main] INFO  resources.base - Navigated to homepage
-17:32:16.703 [main] INFO  resources.base - Window maximized
-17:32:19.073 [main] INFO  resources.base - Login Successful
-17:32:19.073 [main] INFO  resources.base - ***Driver initialization ends***
-17:32:19.102 [main] INFO  resources.base - 
-17:32:19.102 [main] INFO  resources.base - ***Create Scheduled Session Starts here***
-17:32:19.857 [main] INFO  resources.base - All session list shown
+18:20:49.555 [main] INFO  resources.base - ***Driver is initialized***
+18:21:00.828 [main] INFO  resources.base - Navigated to homepage
+18:21:00.834 [main] INFO  resources.base - Window maximized
+18:21:03.200 [main] INFO  resources.base - Login Successful
+18:21:03.200 [main] INFO  resources.base - ***Driver initialization ends***
+18:21:03.231 [main] INFO  resources.base - 
+18:21:03.231 [main] INFO  resources.base - ***Archive Session Starts here***
+18:21:22.152 [main] INFO  resources.base - Session Filter Clicked

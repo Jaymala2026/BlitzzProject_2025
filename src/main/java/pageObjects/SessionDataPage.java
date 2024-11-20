@@ -9,8 +9,8 @@ public class SessionDataPage {
 
 
 	By sessionAllData = By.id("showSessionDetails");
-	By sessionDetailsTab = By.xpath("//*[@id='showSessionDetails']/div/div[3]/div/div/div[1]/ul/li[1]/a");
-	By sessionDetailsTabID = By.xpath("//*[@id='showSessionDetails']/div/div[1]");
+	By sessionDetailsTab = By.xpath("//span[normalize-space()='Details']");
+	By sessionDetailsTabID = By.xpath("//div[@class='session-detail-top-code']");
 	By sessionDetailsTabReference = By.xpath("//span[@ng-show='sessionDetails.REFERENCEID']");
 	By sessionDetailsTabCP = By.xpath("//*[@id='chat-details']/div/div[1]/div[1]/div/div[2]/div[1]/p");
 	By sessionDetailsTabAssignTo = By.className("assign-user");
@@ -19,8 +19,8 @@ public class SessionDataPage {
 	By sessionDetailsEndSessionButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]");
 	By sessionDetailsTabSessionID = By.xpath("//*[@id='showSessionDetails']/div/div[1]");
 	By sessionDetailsTabSessionScheduleTime = By.xpath("//*[@id='chat-details']/div/div[1]/div[1]/div/div[2]/div[4]/p/span[1]");
-	By sessionDetailsTabSessionArchiveButton = By.xpath("//*[@id='chat-details']/div/div[2]/a[3]/div");
-	By sessionDetailsTabSessionArchivePopUpArchiveButton = By.xpath("//*[@id='kt_modal_11']/div/div/div[3]/button[2]");
+	By sessionDetailsTabSessionArchiveButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]/button");
+	By sessionDetailsTabSessionArchivePopUpArchiveButton = By.xpath("//button[normalize-space()='Archive Session']");
 
 	By sessionNotesTab = By.xpath("//*[@id='showSessionDetails']/div/div[3]/div/div/div[1]/ul/li[2]/a");
 	By sessionNotes = By.xpath("//*[@id='notes-list']");
