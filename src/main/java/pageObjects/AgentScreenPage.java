@@ -8,14 +8,13 @@ import org.openqa.selenium.WebElement;
 
 public class AgentScreenPage {
 	public WebDriver driver;
-//	
-
+	
 	By welcomeText = By.cssSelector("div[class='session-welcome-text'] p");
 	By whatsNew = By.xpath("//button[@data-testid='whatsNewButton']");
 	By whatsNewCloseButton = By.xpath("/html/body/div/div[1]/div[3]");
 	By whatsNewOutsideClick = By.id("beamerOverlay");
 	By languageList = By.xpath("//*[@id='style-1']");
-	By scheduleSessionToggle = By.xpath("//*[@id='kt_modal_10']/div/div/form/div[1]/div[4]/div[1]/div[2]");
+	By scheduleSessionToggle = By.xpath("//div[@class='on-off-switch disable-on-off-switch1 collapsed']//label");
 	By scheduleSessionDateAndTime = By.xpath("//*[@id='kt_modal_10']/div/div/form/div[1]/div[4]/div[2]/div[2]");
 	By scheduleSessionStartDate = By.id("session-start-date");
 	By scheduleSessionStartDateIcon = By.id("fromdate");
@@ -31,6 +30,29 @@ public class AgentScreenPage {
 	By scheduleSessionEndTime = By.id("session-end-time");
 	By scheduleSessionEndTimeIcon = By.id("totime");
 	By scheduleSessionEndTimeContainer = By.id("session-end-time-container");
+//	
+
+//	By welcomeText = By.cssSelector("div[class='session-welcome-text'] p");
+//	By whatsNew = By.xpath("//button[@data-testid='whatsNewButton']");
+//	By whatsNewCloseButton = By.xpath("/html/body/div/div[1]/div[3]");
+//	By whatsNewOutsideClick = By.id("beamerOverlay");
+//	By languageList = By.xpath("//*[@id='style-1']");
+//	By scheduleSessionToggle = By.xpath("//*[@id='kt_modal_10']/div/div/form/div[1]/div[4]/div[1]/div[2]");
+//	By scheduleSessionDateAndTime = By.xpath("//*[@id='kt_modal_10']/div/div/form/div[1]/div[4]/div[2]/div[2]");
+//	By scheduleSessionStartDate = By.id("session-start-date");
+//	By scheduleSessionStartDateIcon = By.id("fromdate");
+//	By scheduleSessionStartDateContainer = By.xpath("//*[@id='session-start-date-container']/div/div/table/tbody/tr"); 
+//	By scheduleSessionStartTime = By.id("session-start-time");
+//	By scheduleSessionStartTimeIcon = By.id("fromtime");
+//	By scheduleSessionStartTimeContainer = By.id("session-start-time-container");
+//	By scheduleSessionStartDateCurrentDate = By.xpath("//*[@class='active day']");
+//	By scheduleSessionStartDateFutureDate = By.xpath("//*[@class='day']");
+//	By scheduleSessionEndDate = By.id("session-end-date");
+//	By scheduleSessionEndDateIcon = By.id("todate");
+//	By scheduleSessionEndDateContainer = By.id("session-start-time-container");
+//	By scheduleSessionEndTime = By.id("session-end-time");
+//	By scheduleSessionEndTimeIcon = By.id("totime");
+//	By scheduleSessionEndTimeContainer = By.id("session-end-time-container");
 	
 	public AgentScreenPage(WebDriver driver) {
 		// TODO Auto-generated constructor stub

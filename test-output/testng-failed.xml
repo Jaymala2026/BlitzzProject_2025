@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="agent.FilterAndSortBy">
+      <class name="agent.AgentScreen">
         <methods>
-          <include name="assignedTo_FilterAndSortBy"/>
-          <include name="tearDown_FilterAndSortBy"/>
-          <include name="initializeAndLogin_FilterAndSortBy"/>
+          <include name="tearDown_AgentScreen"/>
+          <include name="initializeAndLogin_AgentScreen"/>
+          <include name="createScheduledSession_AgentScreen"/>
         </methods>
-      </class> <!-- agent.FilterAndSortBy -->
+      </class> <!-- agent.AgentScreen -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -1,8 +1,5 @@
-15:21:46.230 [main] INFO  resources.base - ***Driver is initialized***
-15:21:52.032 [main] INFO  resources.base - Navigated to homepage
-15:21:52.058 [main] INFO  resources.base - Window maximized
-15:22:07.945 [main] INFO  resources.base - Login Successful
-15:22:07.946 [main] INFO  resources.base - ***Driver initialization ends***
-15:22:07.976 [main] INFO  resources.base - 
-15:22:07.976 [main] INFO  resources.base - ***Search***
-15:22:10.655 [main] INFO  resources.base - I have completed searching after formatting sessionID
+20:19:35.846 [main] INFO  resources.base - Upcoming session list shown
+20:20:17.412 [main] INFO  resources.base - Creating new scheduled session
+20:59:35.860 [main] INFO  resources.base - 
+20:59:35.864 [main] INFO  resources.base - ***Agent Screen starts here***
+20:59:41.115 [main] INFO  resources.base - Capabilities {browserName: chrome, goog:chromeOptions: {args: [disable-gpu, use-fake-ui-for-media-stream, use-fake-device-for-media-s..., start-maximized, --remote-allow-origins=*], extensions: [], prefs: {navigator.mediaDevices.getDisplayMedia.video.displaySurface: window, profile.content_settings.exceptions.media_stream_camera.'https://<oursite>:443,'.setting: 1, profile.content_settings.exceptions.media_stream_mic.'https://<oursite>:443,'.setting: 1}}}

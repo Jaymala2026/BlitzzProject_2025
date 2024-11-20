@@ -1,0 +1,8 @@
+17:32:07.319 [main] INFO  resources.base - ***Driver is initialized***
+17:32:16.691 [main] INFO  resources.base - Navigated to homepage
+17:32:16.703 [main] INFO  resources.base - Window maximized
+17:32:19.073 [main] INFO  resources.base - Login Successful
+17:32:19.073 [main] INFO  resources.base - ***Driver initialization ends***
+17:32:19.102 [main] INFO  resources.base - 
+17:32:19.102 [main] INFO  resources.base - ***Create Scheduled Session Starts here***
+17:32:19.857 [main] INFO  resources.base - All session list shown

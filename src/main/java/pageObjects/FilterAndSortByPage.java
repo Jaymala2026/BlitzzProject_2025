@@ -18,7 +18,8 @@ public class FilterAndSortByPage {
 	By sessionFilterOptionsClosed = By.xpath("(//a[normalize-space()='Closed'])[1]");
 	By sessionFilterOptionsArchived = By.xpath("(//a[normalize-space()='Closed'])[1]");
 
-	By sessionList = By.xpath("(//div[@class='session-list-box'])");
+	By sessionList = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]");
+	By sessionBox = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]/div");
 
 	By sortBy = By.id("session-sorting-filter");
 	By sortByCreated = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='created']");
@@ -98,7 +99,10 @@ public class FilterAndSortByPage {
 	public List<WebElement> getSessionList() {
 		return driver.findElements(sessionList);
 	}
-
+	
+	public WebElement getSessionBox() {
+		return  getSessionList().get(0).findElement(sessionBox);
+	}
 	public WebElement getSortBy() {
 		return driver.findElement(sortBy);
 	}

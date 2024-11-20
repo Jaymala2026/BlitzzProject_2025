@@ -72,7 +72,8 @@ public class AgentScreen extends base {
 		Thread.sleep(3000);
 		AgentScreenPage agentScreenPageO = new AgentScreenPage(driver);
 
-		Assert.assertEquals(agentScreenPageO.getWelcomeText().getText(), "Get started by creating a new session below.");
+		Assert.assertEquals(agentScreenPageO.getWelcomeText().getText(),
+				"Get started by creating a new session below.");
 
 		log.info("Welcome text verified");
 		System.out.println("Welcome text verified");
@@ -101,7 +102,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Verify What's New Ends***");
 	}
 
-@Test(priority = 6000)
+	@Test(priority = 6000)
 	public void fetchMoreButtonOptions_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Fetch more button Starts here***");
@@ -133,7 +134,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Fetch more button Ends***");
 	}
 
-@Test(priority = 8000)
+	@Test(priority = 8000)
 	public void validateLanguageList_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate language list Starts here***");
@@ -157,7 +158,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate language list Ends***");
 	}
 
- @Test(priority = 10000)
+	@Test(priority = 10000)
 	public void validateSettingsURL_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate Settings URL Starts here***");
@@ -185,7 +186,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate Settings URL Ends***");
 	}
 
-@Test(priority = 12000)
+	@Test(priority = 12000)
 	public void validateReportURL_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate Reports URL Starts here***");
@@ -214,7 +215,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate Reports URL Ends***");
 	}
 
-@Test(priority = 14000)
+	@Test(priority = 14000)
 	public void validateBillingURL_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Validate Billing URL Starts here***");
@@ -241,7 +242,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Validate Billing URL Ends***");
 	}
 
-@Test(priority = 16000)
+	@Test(priority = 16000)
 	public void createScheduledSession_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Create Scheduled Session Starts here***");
@@ -256,64 +257,64 @@ public class AgentScreen extends base {
 
 		log.info("All session list shown");
 		System.out.println("Logs: All session list shown");
-		
+
 		filterAndSortByPageO.getSessionFilterOptionsUpcoming().click();
-		
+
 		log.info("Upcoming session list shown");
 		System.out.println("Logs: Upcoming session list shown");
-		
-		if(filterAndSortByPageO.getSessionList().size() > 0) {
-			
+
+		if (filterAndSortByPageO.getSessionList().size() > 0) {
+
 			log.info("There is already created scheduled session");
 			System.out.println("Logs: There is already created scheduled session");
-			
+
 			filterAndSortByPageO.getSessionList().get(0).click();
-			
+
 			log.info("Clicked on first upcoming session in list");
 			System.out.println("Logs: Clicked on first upcoming session in list");
-			
+
 			Thread.sleep(2000);
 		}
-		
-		else{
-		showMePageO.getNewSessionButton().click();
-		
-		log.info("Creating new scheduled session");
-		System.out.println("Logs: Creating new scheduled session");
-		
-		Thread.sleep(2000);
-		agentScreenPageO.getScheduleSessionToggle().click();
-		
-		log.info("Scheduled session toggle turned ON");
-		System.out.println("Logs: Scheduled session toggle turned ON");
-		
-		showMePageO.getReferenceField().sendKeys(ShowMe.getAlphaNumericString(n));
-		
-		showMePageO.getEnterSessionDetailsNextButton().click();
-		
-		log.info("New session created");
-		System.out.println("Logs: New session created");
-		
-		Thread.sleep(2000);
-		showMePageO.getInvitePopUpCloseButton().click();
-		
-		log.info("Invite pop-up closed");
-		System.out.println("Logs: Invite pop up closed");
-		
-		filterAndSortByPageO.getSessionList().get(0).click();
-		
-		log.info("Clicked on first upcoming session in list");
-		System.out.println("Logs: Clicked on first upcoming session in list");
-		
-		Thread.sleep(2000);
+
+		else {
+			showMePageO.getNewSessionButton().click();
+
+			log.info("Creating new scheduled session");
+			System.out.println("Logs: Creating new scheduled session");
+
+			Thread.sleep(2000);
+			agentScreenPageO.getScheduleSessionToggle().click();
+
+			log.info("Scheduled session toggle turned ON");
+			System.out.println("Logs: Scheduled session toggle turned ON");
+
+			showMePageO.getReferenceField().sendKeys(ShowMe.getAlphaNumericString(n));
+
+			showMePageO.getEnterSessionDetailsNextButton().click();
+
+			log.info("New session created");
+			System.out.println("Logs: New session created");
+
+			Thread.sleep(2000);
+			showMePageO.getInvitePopUpCloseButton().click();
+
+			log.info("Invite pop-up closed");
+			System.out.println("Logs: Invite pop up closed");
+
+			filterAndSortByPageO.getSessionList().get(0).click();
+
+			log.info("Clicked on first upcoming session in list");
+			System.out.println("Logs: Clicked on first upcoming session in list");
+
+			Thread.sleep(2000);
 		}
 		scheduledSessionID = sessionDataPageO.getSessionDetailsTabSessionID().getText();
-		
+
 		log.info("Fetched session ID");
 		System.out.println("Logs: Fetched session ID");
-		
-		System.out.println("Session ID "+scheduledSessionID);
-		
+
+		System.out.println("Session ID " + scheduledSessionID);
+
 		log.info("***Create Scheduled Session Ends***");
 		System.out.println("Logs: ***Create Scheduled Session Ends***");
 	}
@@ -324,34 +325,34 @@ public class AgentScreen extends base {
 		log.info("***Fetch Time and Date of Scheduled session Starts here***");
 		System.out.println("");
 		System.out.println("Logs: ***Fetch Time and Date of Scheduled session Starts here***");
-		
+
 		SessionDataPage sessionDataPageO = new SessionDataPage(driver);
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
-		
+
 		filterAndSortByPageO.getSessionSearchIcon().click();
-		String sessionID = scheduledSessionID.substring(0,3); 
+		String sessionID = scheduledSessionID.substring(0, 3);
 		filterAndSortByPageO.getSessionSearchField().sendKeys(sessionID);
 		Thread.sleep(2000);
-		
+
 		log.info("Searched for upcoming session ID");
 		System.out.println("Logs: Searched for upcoming session ID");
-		
-		if(filterAndSortByPageO.getSessionList().size() > 0) {
+
+		if (filterAndSortByPageO.getSessionList().size() > 0) {
 			filterAndSortByPageO.getSessionList().get(0).click();
 			Thread.sleep(3000);
-			System.out.println("Scheduled Time = "+sessionDataPageO.getSessionDetailsTabSessionScheduleTime().getText());
-			
+			System.out.println(
+					"Scheduled Time = " + sessionDataPageO.getSessionDetailsTabSessionScheduleTime().getText());
+
 			log.info("Fetched session date and time");
 			System.out.println("Logs: Fetched session date and time");
-		}
-		else {
+		} else {
 			System.out.println("Data not available");
-			
+
 			log.info("Scheduled session date and time data not available");
 			System.out.println("Logs: Scheduled session date and time data not available");
 		}
 		Thread.sleep(5000);
-		
+
 		log.info("***Fetch Time and Date of Scheduled session Ends***");
 		System.out.println("Logs: ***Fetch Time and Date of Scheduled session Ends***");
 	}
@@ -404,7 +405,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Fetch all Session ID Ends***");
 	}
 
-//	@Test(priority = 22000)
+	@Test(priority = 22000)
 	public void endSession_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***End Session Starts here***");
@@ -424,7 +425,7 @@ public class AgentScreen extends base {
 		log.info("All Active Session list shown");
 		System.out.println("Logs: All Active Session list shown");
 
-		if (filterAndSortByPageO.getSessionList().size() <= 0) {
+		if (filterAndSortByPageO.getSessionList().size() == 0) {
 
 			showMePageO.getNewSessionButton().click();
 
@@ -439,12 +440,12 @@ public class AgentScreen extends base {
 			showMePageO.getEnterSessionDetailsNextButton().click();
 			Thread.sleep(2000);
 			showMePageO.getInvitePopUpCloseButton().click();
-			
+
 			log.info("Invite PopUp closed");
 			System.out.println("Logs: Invite PopUp closed");
 
 		}
-		filterAndSortByPageO.getSessionList().get(0).click();
+	 filterAndSortByPageO.getSessionBox().click();
 		Thread.sleep(2000);
 		SessionDataPage sessionDataPageO = new SessionDataPage(driver);
 		sessionDataPageO.getSessionDetailsEndSessionButton().click();
@@ -473,20 +474,20 @@ public class AgentScreen extends base {
 
 		filterAndSortByPageO.getSessionList().get(0).click();
 		Thread.sleep(2000);
-		
+
 		log.info("First session is clicked");
 		System.out.println("Logs: First session is clicked");
-	
+
 		SessionDataPage sessionDataPageO = new SessionDataPage(driver);
 		sessionDataPageO.getSessionDetailsTab().click();
 		Thread.sleep(3000);
 		archiveSessionID = sessionDataPageO.getSessionDetailsTabID().getText();
 		System.out.println("Session ID = " + archiveSessionID);
 		Thread.sleep(3000);
-		
+
 		log.info("Session ID fetched");
 		System.out.println("Session ID fetched");
-		
+
 		sessionDataPageO.getSessionDetailsTabSessionArchiveButton().click();
 		Thread.sleep(2000);
 		sessionDataPageO.getsessionDetailsTabSessionArchivePopUpArchiveButton().click();
@@ -494,7 +495,7 @@ public class AgentScreen extends base {
 		log.info("***Archive Session Ends***");
 		System.out.println("Logs: ***Archive Session Ends***");
 	}
-	
+
 	@AfterTest
 	public void tearDown_AgentScreen() throws IOException {
 		logOutAgent();
