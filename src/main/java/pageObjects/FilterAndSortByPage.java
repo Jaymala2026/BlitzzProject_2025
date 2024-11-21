@@ -14,9 +14,9 @@ public class FilterAndSortByPage {
 	By sessionFilterAllOptions = By.xpath("//*[@class='dropdown-menu show']");
 	By sessionFilterOptionsAll = By.xpath("//a[normalize-space()='All']");
 	By sessionFilterOptionsActive = By.xpath("//a[normalize-space()='Active']");
-	By sessionFilterOptionsUpcoming = By.xpath("(//a[normalize-space()='Upcoming'])[1]");
-	By sessionFilterOptionsClosed = By.xpath("(//a[normalize-space()='Closed'])[1]");
-	By sessionFilterOptionsArchived = By.xpath("(//a[normalize-space()='Closed'])[1]");
+	By sessionFilterOptionsUpcoming = By.xpath("//a[normalize-space()='Upcoming']");
+	By sessionFilterOptionsClosed = By.xpath("//a[normalize-space()='Closed']");
+	By sessionFilterOptionsArchived = By.xpath("//a[normalize-space()='Archived']");
 
 	By sessionList = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]");
 	By sessionBox = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]/div");

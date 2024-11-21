@@ -45,7 +45,7 @@ public class AgentScreen extends base {
 
 		driver.get(prop.getProperty("url"));
 
-		log.info("Navigated to homepage");
+	log.info("Navigated to homepage");
 		System.out.println("Logs: Navigated to homepage");
 
 		driver.manage().window().maximize();
@@ -257,7 +257,8 @@ public class AgentScreen extends base {
 
 		log.info("All session list shown");
 		System.out.println("Logs: All session list shown");
-
+		
+		filterAndSortByPageO.getSessionFilter().click();
 		filterAndSortByPageO.getSessionFilterOptionsUpcoming().click();
 
 		log.info("Upcoming session list shown");
@@ -445,7 +446,7 @@ public class AgentScreen extends base {
 			System.out.println("Logs: Invite PopUp closed");
 
 		}
-	 filterAndSortByPageO.getSessionBox().click();
+		filterAndSortByPageO.getSessionBox().click();
 		Thread.sleep(2000);
 		SessionDataPage sessionDataPageO = new SessionDataPage(driver);
 		sessionDataPageO.getSessionDetailsEndSessionButton().click();

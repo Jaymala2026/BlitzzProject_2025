@@ -11,8 +11,8 @@ public class SessionDataPage {
 	By sessionAllData = By.id("showSessionDetails");
 	By sessionDetailsTab = By.xpath("//span[normalize-space()='Details']");
 	By sessionDetailsTabID = By.xpath("//div[@class='session-detail-top-code']");
-	By sessionDetailsTabReference = By.xpath("//span[@ng-show='sessionDetails.REFERENCEID']");
-	By sessionDetailsTabCP = By.xpath("//*[@id='chat-details']/div/div[1]/div[1]/div/div[2]/div[1]/p");
+	By sessionDetailsTabReference = By.xpath("//div[@class='session-reference']");
+	By sessionDetailsTabCP = By.xpath("//div[@class='session-info-row']//div[1]//p[1]");
 	By sessionDetailsTabAssignTo = By.className("assign-user");
 	By sessionDetailsTabDuration = By.xpath("//*[@id='chat-details']/div/div[1]/div[1]/div/div[2]/div[3]/p");
 	By sessionDetailsTabCreatedOn = By.xpath("//*[@id='chat-details']/div/div[1]/div[1]/div/div[2]/div[4]/div/div/p");

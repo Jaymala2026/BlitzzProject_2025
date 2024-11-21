@@ -14,7 +14,7 @@ public class AgentScreenPage {
 	By whatsNewCloseButton = By.xpath("/html/body/div/div[1]/div[3]");
 	By whatsNewOutsideClick = By.id("beamerOverlay");
 	By languageList = By.xpath("//*[@id='style-1']");
-	By scheduleSessionToggle = By.xpath("//div[@class='on-off-switch disable-on-off-switch1 collapsed']//label");
+	By scheduleSessionToggle = By.xpath("//div[@class='on-off-switch collapsed disable-on-off-switch1']");
 	By scheduleSessionDateAndTime = By.xpath("//*[@id='kt_modal_10']/div/div/form/div[1]/div[4]/div[2]/div[2]");
 	By scheduleSessionStartDate = By.id("session-start-date");
 	By scheduleSessionStartDateIcon = By.id("fromdate");
@@ -81,6 +81,7 @@ public class AgentScreenPage {
 	}
 	
 	public WebElement getScheduleSessionToggle() {
+	//	WebElement webEle= driver.findElement(scheduleSessionToggle);
 		return driver.findElement(scheduleSessionToggle);
 	}
 	

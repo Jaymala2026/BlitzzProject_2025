@@ -1,8 +1,2 @@
-18:20:49.555 [main] INFO  resources.base - ***Driver is initialized***
-18:21:00.828 [main] INFO  resources.base - Navigated to homepage
-18:21:00.834 [main] INFO  resources.base - Window maximized
-18:21:03.200 [main] INFO  resources.base - Login Successful
-18:21:03.200 [main] INFO  resources.base - ***Driver initialization ends***
-18:21:03.231 [main] INFO  resources.base - 
-18:21:03.231 [main] INFO  resources.base - ***Archive Session Starts here***
-18:21:22.152 [main] INFO  resources.base - Session Filter Clicked
+23:59:03.482 [main] INFO  resources.base - ***Agent Screen starts here***
+23:59:06.389 [main] INFO  resources.base - Capabilities {browserName: chrome, goog:chromeOptions: {args: [disable-gpu, use-fake-ui-for-media-stream, use-fake-device-for-media-s..., start-maximized, --remote-allow-origins=*], extensions: [], prefs: {navigator.mediaDevices.getDisplayMedia.video.displaySurface: window, profile.content_settings.exceptions.media_stream_camera.'https://<oursite>:443,'.setting: 1, profile.content_settings.exceptions.media_stream_mic.'https://<oursite>:443,'.setting: 1}}}

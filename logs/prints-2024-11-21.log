@@ -1,0 +1,8 @@
+13:52:29.170 [main] INFO  resources.base - Driver is initialized
+13:52:35.737 [main] INFO  resources.base - Navigated to homepage
+13:52:35.752 [main] INFO  resources.base - Window maximized
+13:52:38.954 [main] INFO  resources.base - Login Successful
+13:52:38.989 [main] INFO  resources.base - 
+13:52:38.989 [main] INFO  resources.base - ***Fetch Session Data starts here***
+13:52:41.458 [main] INFO  resources.base - Fetching Session Data of 1st Session
+13:52:50.212 [main] INFO  resources.base - Session ID= 204-852-269

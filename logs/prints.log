@@ -1,8 +1,6 @@
-18:21:39.736 [main] INFO  resources.base - All Closed Session list shown
-18:21:50.200 [main] INFO  resources.base - First session is clicked
-18:22:13.584 [main] INFO  resources.base - Session ID fetched
-18:25:55.552 [main] INFO  resources.base - ***Archive Session Ends***
-18:25:56.335 [main] INFO  resources.base - Logout Successful
-18:25:56.708 [main] INFO  resources.base - Window closed
-18:25:56.708 [main] INFO  resources.base - 
-18:25:56.708 [main] INFO  resources.base - ***Agent Screen Ends here***
+13:52:50.271 [main] INFO  resources.base - Session Reference= Tester-01
+13:52:50.340 [main] INFO  resources.base - Session Collaboration Profile= Collaboration Profile: Default
+13:53:00.576 [main] INFO  resources.base - Logout Successful
+13:53:01.062 [main] INFO  resources.base - Window closed
+13:53:01.062 [main] INFO  resources.base - 
+13:53:01.062 [main] INFO  resources.base - ***Session Data Ends here***
