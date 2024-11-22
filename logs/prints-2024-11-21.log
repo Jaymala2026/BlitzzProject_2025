@@ -1,8 +1,4 @@
-13:52:29.170 [main] INFO  resources.base - Driver is initialized
-13:52:35.737 [main] INFO  resources.base - Navigated to homepage
-13:52:35.752 [main] INFO  resources.base - Window maximized
-13:52:38.954 [main] INFO  resources.base - Login Successful
-13:52:38.989 [main] INFO  resources.base - 
-13:52:38.989 [main] INFO  resources.base - ***Fetch Session Data starts here***
-13:52:41.458 [main] INFO  resources.base - Fetching Session Data of 1st Session
-13:52:50.212 [main] INFO  resources.base - Session ID= 204-852-269
+19:48:56.007 [main] INFO  resources.base - ***Session Data Ends here***
+19:49:46.022 [main] INFO  resources.base - 
+19:49:46.026 [main] INFO  resources.base - ***SessionData starts here***
+19:49:48.519 [main] INFO  resources.base - Capabilities {browserName: chrome, goog:chromeOptions: {args: [disable-gpu, use-fake-ui-for-media-stream, use-fake-device-for-media-s..., start-maximized, --remote-allow-origins=*], extensions: [], prefs: {navigator.mediaDevices.getDisplayMedia.video.displaySurface: window, profile.content_settings.exceptions.media_stream_camera.'https://<oursite>:443,'.setting: 1, profile.content_settings.exceptions.media_stream_mic.'https://<oursite>:443,'.setting: 1}}}

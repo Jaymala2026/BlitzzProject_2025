@@ -4,6 +4,7 @@ import java.io.IOException;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
@@ -79,17 +80,34 @@ public class SessionData extends base {
 		SessionDataPage sessionDataPageO = new SessionDataPage(driver);
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		filterAndSortByPageO.getSessionList().get(0).click();
+		
 		Thread.sleep(4000);
-		filterAndSortByPageO.getSessionList().get(1).click();
-		filterAndSortByPageO.getSessionList().get(0).click();
+		
+		filterAndSortByPageO.getSessionBox().click();
+
 		Thread.sleep(15000);
-		sessionDataPageO.getSessionDownloadImages().click();
-		Thread.sleep(10000);
-		Thread.sleep(4000);
 
-		log.info("I downloaded Images");
-		System.out.println("I downloaded Images");
+		String imageCountElement = sessionDataPageO.getSessionDownloadImagesCount().getText();
+		Thread.sleep(2000);
+		int imagecount = Integer.parseInt(imageCountElement.trim());
+		if(imagecount == 0)
+		{
+			System.out.println("Images are not Available");
+		}
+		else
+		{	
+			System.out.println("Images are Available");
 
+			WebElement clickimage = sessionDataPageO.getSessionDownloadImages();
+			clickimage.click();
+			
+			Thread.sleep(14000);
+			Thread.sleep(4000);
+
+			log.info("I downloaded Images");
+			System.out.println("I downloaded Images");
+		}
+	//	sessionDataPageO.getSessionDownloadImages().click();
 	}
 
 	@Test(priority = 3)
