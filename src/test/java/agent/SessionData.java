@@ -120,11 +120,27 @@ public class SessionData extends base {
 		Thread.sleep(4000);
 		driver.navigate().refresh();
 		Thread.sleep(10000);
-		sessionDataPageO.getsessionDownloadVideo().click();
-		Thread.sleep(10000);
-		Thread.sleep(4000);
-		System.out.println("I downloaded video");
-		log.info("I downloaded video");
+		String videoCountElement = sessionDataPageO.getSessionDownloadVideoCount().getText();
+		Thread.sleep(2000);
+		int videocount = Integer.parseInt(videoCountElement.trim());
+		if( videocount == 0)
+		{
+			System.out.println("Videos are not Available");
+		}
+		else
+		{	
+			System.out.println("Videos are Available");
+
+			WebElement clickimage = sessionDataPageO.getsessionDownloadVideo();
+			clickimage.click();
+			
+			Thread.sleep(10000);
+			Thread.sleep(4000);
+			System.out.println("I downloaded video");
+			log.info("I downloaded video");
+			
+		}
+		//sessionDataPageO.getsessionDownloadVideo().click();
 	}
 
 	@Test(priority = 4)

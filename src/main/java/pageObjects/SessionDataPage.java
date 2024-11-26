@@ -37,7 +37,8 @@ public class SessionDataPage {
 	By sessionDownloadImages = By.xpath("/html[1]/body[1]/div[1]/div[4]/div[2]/div[1]/div[3]/div[2]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[1]/div[1]/button[1]");
 	By sessionDownloadImagesCount = By.xpath("//div[@class='action-link-box']//span[2]");
     //By sessionDownloadImages = By.xpath("/html/body/div[6]/div[2]/div/div[2]/div[1]/div/div[3]/div/div/div[2]/div[1]/div/div[1]/div[3]/div[2]/ul/li[1]/a/span");
-	By sessionDownloadVideo = By.xpath("//*[@id='chat-details']/div/div[1]/div[3]/div[2]/ul/li[2]/a[1]/span");
+	By sessionDownloadVideoCount = By.xpath("//div[@title='Download Recording']//span[2]");
+	By sessionDownloadVideo = By.xpath("//button[@data-testid='downloadRecBtn']//span[@class='btn-icon icon-download']");
 	By sessionDownloadReport = By.xpath("//*[@id='chat-details']/div/div[1]/div[3]/div[2]/ul/li[3]/a/span");
 
 //	By sessionAllData = By.id("showSessionDetails");
@@ -170,6 +171,10 @@ public class SessionDataPage {
 	
 	public WebElement getsessionDownloadVideo() {
 		return driver.findElement(sessionDownloadVideo);
+	}
+	
+	public WebElement getSessionDownloadVideoCount() {
+		return driver.findElement(sessionDownloadVideoCount);
 	}
 
 	public WebElement getSessionDownloadReport() {
