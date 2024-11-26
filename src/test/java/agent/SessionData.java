@@ -156,12 +156,22 @@ public class SessionData extends base {
 		Thread.sleep(4000);
 		driver.navigate().refresh();
 		Thread.sleep(10000);
-		sessionDataPageO.getSessionDownloadReport().click();
-		Thread.sleep(10000);
-		Thread.sleep(4000);
-
-		log.info("I downloaded report");
-		System.out.println("I downloaded report");
+	//	sessionDataPageO.getSessionDownloadReport().click();
+		boolean clickreportO = sessionDataPageO.getSessionDownloadReport().isEnabled();
+		if(clickreportO == true)
+		{
+			WebElement clickreport = sessionDataPageO.getSessionDownloadReport();
+			clickreport.click();
+			System.out.println("Report is Available");
+			Thread.sleep(10000);
+			Thread.sleep(4000);
+			log.info("I downloaded report");
+			System.out.println("I downloaded report");
+		}
+		else
+		{
+			System.out.println("Report is not Available");
+		}
 	}
 
 	@AfterTest

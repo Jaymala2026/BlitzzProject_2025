@@ -5,8 +5,8 @@
     <classes>
       <class name="agent.SessionData">
         <methods>
+          <include name="sessionDownloadReport_SessionData"/>
           <include name="tearDown_SessionData"/>
-          <include name="sessionDownloadImages_SessionData"/>
           <include name="initializeAndLogin_SessionData"/>
         </methods>
       </class> <!-- agent.SessionData -->
