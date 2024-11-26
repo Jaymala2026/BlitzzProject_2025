@@ -284,13 +284,19 @@ public class AgentScreen extends base {
 			System.out.println("Logs: Creating new scheduled session");
 
 			Thread.sleep(2000);
-			agentScreenPageO.getScheduleSessionToggle().click();
+		
 
 			log.info("Scheduled session toggle turned ON");
 			System.out.println("Logs: Scheduled session toggle turned ON");
 
 			showMePageO.getReferenceField().sendKeys(ShowMe.getAlphaNumericString(n));
-
+			
+//			boolean isChecked = agentScreenPageO.getScheduleSessionToggle().isSelected();
+//	        Assert.assertFalse(isChecked);
+//		//	agentScreenPageO.getScheduleSessionToggle().click();
+//		    isChecked = agentScreenPageO.getScheduleSessionToggle().isSelected();
+//	        Assert.assertTrue(isChecked);
+	        agentScreenPageO.getScheduleSessionToggle().click();
 			showMePageO.getEnterSessionDetailsNextButton().click();
 
 			log.info("New session created");
@@ -358,7 +364,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Fetch Time and Date of Scheduled session Ends***");
 	}
 
-//	@Test(priority = 20000)
+	@Test(priority = 20000)
 	public void fetchSessionID_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Fetch all Session ID Starts here***");

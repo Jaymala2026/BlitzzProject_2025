@@ -1,8 +1,8 @@
-16:13:39.847 [main] INFO  resources.base - Driver is initialized
-16:13:45.318 [main] INFO  resources.base - Navigated to homepage
-16:13:45.333 [main] INFO  resources.base - Window maximized
-16:13:52.325 [main] INFO  resources.base - Login Successful
-16:13:52.377 [main] INFO  resources.base - 
-16:13:52.377 [main] INFO  resources.base - ***Download Report starts here***
-16:14:45.195 [main] INFO  resources.base - I downloaded report
-16:14:45.618 [main] INFO  resources.base - Logout Successful
+21:38:55.798 [main] INFO  resources.base - ***Driver is initialized***
+21:39:13.128 [main] INFO  resources.base - Navigated to homepage
+21:39:13.147 [main] INFO  resources.base - Window maximized
+21:39:16.076 [main] INFO  resources.base - Login Successful
+21:39:16.076 [main] INFO  resources.base - ***Driver initialization ends***
+21:39:16.110 [main] INFO  resources.base - 
+21:39:16.110 [main] INFO  resources.base - ***Fetch all Session ID Starts here***
+21:43:40.050 [main] INFO  resources.base - Logout Successful

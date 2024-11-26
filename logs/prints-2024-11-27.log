@@ -1,0 +1,8 @@
+00:23:58.008 [main] INFO  resources.base - ***Driver is initialized***
+00:24:48.954 [main] INFO  resources.base - Navigated to homepage
+00:24:49.032 [main] INFO  resources.base - Window maximized
+00:24:53.644 [main] INFO  resources.base - Login Successful
+00:24:53.644 [main] INFO  resources.base - ***Driver initialization ends***
+00:24:53.777 [main] INFO  resources.base - 
+00:24:53.777 [main] INFO  resources.base - ***Fetch all Session ID Starts here***
+00:28:31.807 [main] INFO  resources.base - ***Fetch all Session ID Ends***

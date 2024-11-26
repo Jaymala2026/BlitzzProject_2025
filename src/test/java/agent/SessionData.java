@@ -54,19 +54,26 @@ public class SessionData extends base {
 
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		filterAndSortByPageO.getSessionList().get(0).click();
+		
+		Thread.sleep(4000);
 
 		log.info("Fetching Session Data of 1st Session");
 		System.out.println("Fetching Session Data of 1st Session");
 
 		detailsTabData();
+		Thread.sleep(4000);
 
 		imageTabData();
+		Thread.sleep(4000);
 
 		notesTabData();
+		Thread.sleep(4000);
 
 		filesTabData();
+		Thread.sleep(4000);
 
 		recordingsTabData();
+		Thread.sleep(4000);
 
 	}
 
@@ -76,17 +83,12 @@ public class SessionData extends base {
 		log.info("***Download Images starts here***");
 		System.out.println("");
 		System.out.println("***Download Images starts here***");
-
+		Thread.sleep(4000);
 		SessionDataPage sessionDataPageO = new SessionDataPage(driver);
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
-		filterAndSortByPageO.getSessionList().get(0).click();
-		
-		Thread.sleep(4000);
-		
+		filterAndSortByPageO.getSessionList().get(0).click();		
 		filterAndSortByPageO.getSessionBox().click();
-
 		Thread.sleep(15000);
-
 		String imageCountElement = sessionDataPageO.getSessionDownloadImagesCount().getText();
 		Thread.sleep(2000);
 		int imagecount = Integer.parseInt(imageCountElement.trim());

@@ -17,7 +17,7 @@ public class SessionDataPage {
 	By sessionDetailsTabDuration = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[3]/p/span");
 	By sessionDetailsTabCreatedOn = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[4]/p/span");
 	By sessionDetailsEndSessionButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]");
-	By sessionDetailsTabSessionID = By.xpath("//*[@id='showSessionDetails']/div/div[1]");
+	By sessionDetailsTabSessionID = By.xpath("//div[@class='session-detail-top-code']");
 	By sessionDetailsTabSessionScheduleTime = By.xpath("//*[@id='chat-details']/div/div[1]/div[1]/div/div[2]/div[4]/p/span[1]");
 	By sessionDetailsTabSessionArchiveButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]/button");
 	By sessionDetailsTabSessionArchivePopUpArchiveButton = By.xpath("//button[normalize-space()='Archive Session']");
