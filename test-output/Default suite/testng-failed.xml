@@ -5,9 +5,9 @@
     <classes>
       <class name="agent.AgentScreen">
         <methods>
-          <include name="fetchSessionID_AgentScreen"/>
           <include name="tearDown_AgentScreen"/>
           <include name="initializeAndLogin_AgentScreen"/>
+          <include name="validateLanguageList_AgentScreen"/>
         </methods>
       </class> <!-- agent.AgentScreen -->
     </classes>

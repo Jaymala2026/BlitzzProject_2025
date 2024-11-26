@@ -21,7 +21,7 @@ public class LoginScreenPage {
 	By title = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[1]/h3");
 	By navBar = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div[4]/div[1]");
 	By languageButton = By.id("dropdownMenuButton1");
-	By languageAll = By.xpath("//*[@id='style-1']/li");
+	By languageAll = By.xpath("//div[@class='dropdown-menu-in available-language-list custom-scroll-div-thin']");
 
 	public LoginScreenPage(WebDriver driver) {
 		// TODO Auto-generated constructor stub

@@ -1,4 +1,7 @@
-00:28:32.227 [main] INFO  resources.base - Logout Successful
-00:28:33.225 [main] INFO  resources.base - Window closed
-00:28:33.226 [main] INFO  resources.base - 
-00:28:33.226 [main] INFO  resources.base - ***Agent Screen Ends here***
+01:28:48.557 [main] INFO  resources.base - Driver is initialized
+01:28:54.562 [main] INFO  resources.base - Navigated to Login Page
+01:28:54.580 [main] INFO  resources.base - Window maximized
+01:28:54.661 [main] INFO  resources.base - 
+01:28:54.661 [main] INFO  resources.base - ***Fetch available language list starts here***
+01:28:55.859 [main] INFO  resources.base - ***Fetch available language list Ends***
+01:28:56.432 [main] INFO  resources.base - Window closed

@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="10" total="11" passed="1" failed="0" skipped="0">
+<testng-results ignored="9" total="10" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-11-27T00:23:53 IST" name="Default suite" finished-at="2024-11-27T00:28:33 IST" duration-ms="279272">
+  <suite started-at="2024-11-27T01:28:35 IST" name="Default suite" finished-at="2024-11-27T01:28:56 IST" duration-ms="20497">
     <groups>
     </groups>
-    <test started-at="2024-11-27T00:23:53 IST" name="Default test" finished-at="2024-11-27T00:28:33 IST" duration-ms="279272">
-      <class name="agent.AgentScreen">
-        <test-method is-config="true" signature="initializeAndLogin_AgentScreen()[pri:0, instance:agent.AgentScreen@299266e2]" started-at="2024-11-27T00:23:53 IST" name="initializeAndLogin_AgentScreen" finished-at="2024-11-27T00:24:53 IST" duration-ms="59682" status="PASS">
+    <test started-at="2024-11-27T01:28:35 IST" name="Default test" finished-at="2024-11-27T01:28:56 IST" duration-ms="20497">
+      <class name="agent.LoginScreen">
+        <test-method is-config="true" signature="initialize_LoginScreen()[pri:0, instance:agent.LoginScreen@5dcbb60]" started-at="2024-11-27T01:28:35 IST" name="initialize_LoginScreen" finished-at="2024-11-27T01:28:54 IST" duration-ms="18638" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- initializeAndLogin_AgentScreen -->
-        <test-method signature="fetchSessionID_AgentScreen()[pri:20000, instance:agent.AgentScreen@299266e2]" started-at="2024-11-27T00:24:53 IST" name="fetchSessionID_AgentScreen" finished-at="2024-11-27T00:28:31 IST" duration-ms="218045" status="PASS">
+        </test-method> <!-- initialize_LoginScreen -->
+        <test-method signature="fetchAvailableLanguageList_LoginScreen()[pri:10000, instance:agent.LoginScreen@5dcbb60]" started-at="2024-11-27T01:28:54 IST" name="fetchAvailableLanguageList_LoginScreen" finished-at="2024-11-27T01:28:55 IST" duration-ms="1220" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- fetchSessionID_AgentScreen -->
-        <test-method is-config="true" signature="tearDown_AgentScreen()[pri:0, instance:agent.AgentScreen@299266e2]" started-at="2024-11-27T00:28:31 IST" name="tearDown_AgentScreen" finished-at="2024-11-27T00:28:33 IST" duration-ms="1397" status="PASS">
+        </test-method> <!-- fetchAvailableLanguageList_LoginScreen -->
+        <test-method is-config="true" signature="teardown_LoginScreen()[pri:0, instance:agent.LoginScreen@5dcbb60]" started-at="2024-11-27T01:28:55 IST" name="teardown_LoginScreen" finished-at="2024-11-27T01:28:56 IST" duration-ms="561" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDown_AgentScreen -->
-      </class> <!-- agent.AgentScreen -->
+        </test-method> <!-- teardown_LoginScreen -->
+      </class> <!-- agent.LoginScreen -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
