@@ -1,7 +1,5 @@
-01:28:48.557 [main] INFO  resources.base - Driver is initialized
-01:28:54.562 [main] INFO  resources.base - Navigated to Login Page
-01:28:54.580 [main] INFO  resources.base - Window maximized
-01:28:54.661 [main] INFO  resources.base - 
-01:28:54.661 [main] INFO  resources.base - ***Fetch available language list starts here***
-01:28:55.859 [main] INFO  resources.base - ***Fetch available language list Ends***
-01:28:56.432 [main] INFO  resources.base - Window closed
+17:33:16.948 [main] INFO  resources.base - All Active Session list shown
+17:33:20.059 [main] INFO  resources.base - Checks for existing Active Session
+17:33:34.747 [main] INFO  resources.base - Guest URL copied
+17:33:51.659 [main] INFO  resources.base - Joining Session At Agent side
+17:33:51.659 [main] INFO  resources.base - ***Create Session Ends***

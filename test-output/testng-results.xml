@@ -1,25 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="9" total="10" passed="1" failed="0" skipped="0">
+<testng-results ignored="4" total="5" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-11-27T01:28:35 IST" name="Default suite" finished-at="2024-11-27T01:28:56 IST" duration-ms="20497">
+  <suite started-at="2024-11-27T17:32:27 IST" name="Default suite" finished-at="2024-11-27T17:34:34 IST" duration-ms="126567">
     <groups>
     </groups>
-    <test started-at="2024-11-27T01:28:35 IST" name="Default test" finished-at="2024-11-27T01:28:56 IST" duration-ms="20497">
-      <class name="agent.LoginScreen">
-        <test-method is-config="true" signature="initialize_LoginScreen()[pri:0, instance:agent.LoginScreen@5dcbb60]" started-at="2024-11-27T01:28:35 IST" name="initialize_LoginScreen" finished-at="2024-11-27T01:28:54 IST" duration-ms="18638" status="PASS">
+    <test started-at="2024-11-27T17:32:27 IST" name="Default test" finished-at="2024-11-27T17:34:34 IST" duration-ms="126567">
+      <class name="agent.ShowMe">
+        <test-method is-config="true" signature="initializeAndLogin_HomeScreen()[pri:0, instance:agent.ShowMe@cf65451]" started-at="2024-11-27T17:32:27 IST" name="initializeAndLogin_HomeScreen" finished-at="2024-11-27T17:32:52 IST" duration-ms="24651" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- initialize_LoginScreen -->
-        <test-method signature="fetchAvailableLanguageList_LoginScreen()[pri:10000, instance:agent.LoginScreen@5dcbb60]" started-at="2024-11-27T01:28:54 IST" name="fetchAvailableLanguageList_LoginScreen" finished-at="2024-11-27T01:28:55 IST" duration-ms="1220" status="PASS">
+        </test-method> <!-- initializeAndLogin_HomeScreen -->
+        <test-method signature="createSession_HomeScreen()[pri:2000, instance:agent.ShowMe@cf65451]" started-at="2024-11-27T17:32:52 IST" name="createSession_HomeScreen" finished-at="2024-11-27T17:33:51 IST" duration-ms="59312" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- fetchAvailableLanguageList_LoginScreen -->
-        <test-method is-config="true" signature="teardown_LoginScreen()[pri:0, instance:agent.LoginScreen@5dcbb60]" started-at="2024-11-27T01:28:55 IST" name="teardown_LoginScreen" finished-at="2024-11-27T01:28:56 IST" duration-ms="561" status="PASS">
+        </test-method> <!-- createSession_HomeScreen -->
+        <test-method is-config="true" signature="tearDown_HomeScreen()[pri:0, instance:agent.ShowMe@cf65451]" started-at="2024-11-27T17:33:51 IST" name="tearDown_HomeScreen" finished-at="2024-11-27T17:34:34 IST" duration-ms="42534" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Sign out']"}
+  (Session info: chrome=130.0.6723.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c9011159b5ef72cf25284729c9fa8376, findElement {using=xpath, value=//span[normalize-space()='Sign out']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 130.0.6723.117, chrome: {chromedriverVersion: 130.0.6723.116 (6ac35f94ae3..., userDataDir: C:\Users\LE-110\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54266}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54266/devtoo..., se:cdpVersion: 130.0.6723.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c9011159b5ef72cf25284729c9fa8376]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//span[normalize-space()='Sign out']"}
+  (Session info: chrome=130.0.6723.117)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [c9011159b5ef72cf25284729c9fa8376, findElement {using=xpath, value=//span[normalize-space()='Sign out']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 130.0.6723.117, chrome: {chromedriverVersion: 130.0.6723.116 (6ac35f94ae3..., userDataDir: C:\Users\LE-110\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54266}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54266/devtoo..., se:cdpVersion: 130.0.6723.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c9011159b5ef72cf25284729c9fa8376
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+at pageObjects.LogoutPage.getLogout(LogoutPage.java:52)
+at resources.base.logOutAgent(base.java:88)
+at agent.ShowMe.tearDown_HomeScreen(ShowMe.java:553)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:62)
+at org.testng.internal.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:385)
+at org.testng.internal.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:321)
+at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:637)
+at org.testng.TestRunner.afterRun(TestRunner.java:877)
+at org.testng.TestRunner.run(TestRunner.java:599)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- teardown_LoginScreen -->
-      </class> <!-- agent.LoginScreen -->
+        </test-method> <!-- tearDown_HomeScreen -->
+      </class> <!-- agent.ShowMe -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

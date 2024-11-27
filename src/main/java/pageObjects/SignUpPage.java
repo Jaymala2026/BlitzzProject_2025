@@ -31,9 +31,9 @@ public class SignUpPage {
 	By signUp = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div[4]/div[1]/a");
 	By signUpEmail = By.xpath("//input[@placeholder='Enter your work email or userid']");
 	By signUpEmailSubmit = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div");
-	By signUpEmailInvalidHeader = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[2]/div");
+	By signUpEmailInvalidHeader = By.xpath("//h5[normalize-space()='Invalid Email or User ID']");
 	By signUpEmailInvalidHeaderDismissButton = By
-			.xpath("//*[@id='kt_modal_verify_account']/div/div/div[3]/button/span");
+			.xpath("//button[normalize-space()='Dismiss']");
 	By signUpEmailAlreadyRegisteredContinueButton = By
 			.xpath("/html/body/div[6]/div[2]/div[2]/div/div/div[3]/button[2]");
 

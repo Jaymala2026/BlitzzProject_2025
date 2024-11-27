@@ -20,7 +20,7 @@ public class LogoutPage {
 	By settingsMoreButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div[2]/div/div/div/ul/li[2]/a/div/span[2]");
 	By reportsMoreButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div[2]/div/div/div/ul/li[3]/a/div/span[2]");
 	By billingMoreButton = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div[2]/div/div/div/ul/li[4]/a/div");
-	By logout = By.xpath("//div[@class='header-profile-dropdown']");
+	By logout = By.xpath("//span[normalize-space()='Sign out']");
 
 	public LogoutPage(WebDriver driver) {
 		// TODO Auto-generated constructor stub

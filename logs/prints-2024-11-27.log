@@ -1,6 +1,8 @@
-00:49:12.254 [main] INFO  resources.base - Window closed
-00:49:12.262 [main] INFO  resources.base - 
-00:49:12.262 [main] INFO  resources.base - ***Agent Screen Ends here***
-01:28:35.962 [main] INFO  resources.base - 
-01:28:35.968 [main] INFO  resources.base - ***Validate Login Page Title starts here***
-01:28:48.546 [main] INFO  resources.base - Capabilities {browserName: chrome, goog:chromeOptions: {args: [disable-gpu, use-fake-ui-for-media-stream, use-fake-device-for-media-s..., start-maximized, --remote-allow-origins=*], extensions: [], prefs: {navigator.mediaDevices.getDisplayMedia.video.displaySurface: window, profile.content_settings.exceptions.media_stream_camera.'https://<oursite>:443,'.setting: 1, profile.content_settings.exceptions.media_stream_mic.'https://<oursite>:443,'.setting: 1}}}
+17:32:33.286 [main] INFO  resources.base - ***Driver is initialized***
+17:32:40.621 [main] INFO  resources.base - Navigated to homepage
+17:32:40.637 [main] INFO  resources.base - Window maximized
+17:32:52.295 [main] INFO  resources.base - Login Successful
+17:32:52.295 [main] INFO  resources.base - ***Driver initialization ends***
+17:32:54.266 [main] INFO  resources.base - 
+17:32:54.267 [main] INFO  resources.base - ***Create Session***
+17:33:12.618 [main] INFO  resources.base - Session Filter Clicked

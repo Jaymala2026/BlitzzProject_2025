@@ -12,8 +12,8 @@ public class ShowMePage {
 	By referenceField = By.xpath("//input[@placeholder='Add Title/Reference']");
 	By enterSessionDetailsNextButton = By.xpath("//button[normalize-space()='Next']");
 	
-	By copyGuestURL = By.xpath("//*[@id='chat-details']/div/div[1]/div[2]/div[2]/ul/li[1]/a/span[2]");
-	By joinSessionAgentSide = By.xpath("//*[@id='chat-details']/div/div[2]/a[1]/div[1]");
+	By copyGuestURL = By.xpath("//div[@title='Copy guest URL']//button[@class='btn action-link-btn btn-primary']");
+	By joinSessionAgentSide = By.xpath("//span[normalize-space()='Join Session']");
 
 	By inviteSmsTab = By.xpath("//*[@ng-click='getInviteType(supportConst.SMS)']");
 	By smsCountryDropDown = By.xpath("//*[@id='smsInviteForm']/div[1]/div[2]/div[1]/div[1]/div/div/div/div[2]");
