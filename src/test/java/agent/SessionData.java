@@ -89,15 +89,10 @@ public class SessionData extends base {
 		filterAndSortByPageO.getSessionList().get(0).click();		
 		filterAndSortByPageO.getSessionBox().click();
 		Thread.sleep(15000);
-		String imageCountElement = sessionDataPageO.getSessionDownloadImagesCount().getText();
-		Thread.sleep(2000);
-		int imagecount = Integer.parseInt(imageCountElement.trim());
-		if(imagecount == 0)
+		
+		boolean clickimagecount = sessionDataPageO.getSessionDownloadImages().isEnabled();
+		if(clickimagecount == true)
 		{
-			System.out.println("Images are not Available");
-		}
-		else
-		{	
 			System.out.println("Images are Available");
 
 			WebElement clickimage = sessionDataPageO.getSessionDownloadImages();
@@ -109,6 +104,21 @@ public class SessionData extends base {
 			log.info("I downloaded Images");
 			System.out.println("I downloaded Images");
 		}
+		else
+		{
+			System.out.println("Images are not Available");
+		}
+//		String imageCountElement = sessionDataPageO.getSessionDownloadImagesCount().getText();
+//		Thread.sleep(2000);
+//		int imagecount = Integer.parseInt(imageCountElement.trim());
+//		if(imagecount == 0)
+//		{
+//			
+//		}
+//		else
+//		{	
+//			
+//		}
 	//	sessionDataPageO.getSessionDownloadImages().click();
 	}
 

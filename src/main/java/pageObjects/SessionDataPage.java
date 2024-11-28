@@ -12,7 +12,7 @@ public class SessionDataPage {
 	By sessionDetailsTab = By.xpath("//span[normalize-space()='Details']");
 	By sessionDetailsTabID = By.xpath("//div[@class='session-detail-top-code']");
 	By sessionDetailsTabReference = By.xpath("//div[@class='session-reference']");
-	By sessionDetailsTabCP = By.xpath("//span[normalize-space()='Default']");
+	By sessionDetailsTabCP = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[1]/p");
 	By sessionDetailsTabAssignTo = By.id("session-user-filter");
 	By sessionDetailsTabDuration = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[3]/p/span");
 	By sessionDetailsTabCreatedOn = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[4]/p/span");

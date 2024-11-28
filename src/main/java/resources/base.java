@@ -70,7 +70,8 @@ public class base {
 
 	public void logInAgent() throws IOException, InterruptedException {
 		LoginPage loginPageO = new LoginPage(driver);
-
+		
+		Thread.sleep(2000);
 		loginPageO.getEmail().sendKeys(prop.getProperty("email"));
 		loginPageO.getPassword().sendKeys(prop.getProperty("password"));
 		Thread.sleep(2000);

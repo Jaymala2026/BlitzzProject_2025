@@ -1,5 +1,6 @@
-17:33:16.948 [main] INFO  resources.base - All Active Session list shown
-17:33:20.059 [main] INFO  resources.base - Checks for existing Active Session
-17:33:34.747 [main] INFO  resources.base - Guest URL copied
-17:33:51.659 [main] INFO  resources.base - Joining Session At Agent side
-17:33:51.659 [main] INFO  resources.base - ***Create Session Ends***
+13:15:40.854 [main] INFO  resources.base - 
+13:15:40.857 [main] INFO  resources.base - ***Download Report starts here***
+13:17:13.619 [main] INFO  resources.base - Logout Successful
+13:17:14.120 [main] INFO  resources.base - Window closed
+13:17:14.120 [main] INFO  resources.base - 
+13:17:14.120 [main] INFO  resources.base - ***Session Data Ends here***
