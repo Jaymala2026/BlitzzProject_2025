@@ -321,7 +321,7 @@ public class AgentScreen extends base {
 		System.out.println("Logs: ***Create Scheduled Session Ends***");
 	}
 
-//	@Test(priority = 18000)
+	@Test(priority = 18000)
 	public void fetchDateAndTimeOfScheduledSession_AgentScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Fetch Time and Date of Scheduled session Starts here***");

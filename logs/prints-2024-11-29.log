@@ -1,7 +1,9 @@
-12:41:36.202 [main] INFO  resources.base - Upcoming session list shown
-12:41:36.528 [main] INFO  resources.base - There is already created scheduled session
-12:41:41.390 [main] INFO  resources.base - Clicked on first upcoming session in list
-12:41:43.486 [main] INFO  resources.base - Fetched session ID
-12:41:43.486 [main] INFO  resources.base - ***Create Scheduled Session Ends***
-12:41:43.780 [main] INFO  resources.base - Logout Successful
-12:41:44.245 [main] INFO  resources.base - Window closed
+15:59:17.066 [main] INFO  resources.base - 
+15:59:17.066 [main] INFO  resources.base - ***Fetch all Session ID Starts here***
+15:59:20.176 [main] INFO  resources.base - 
+15:59:20.176 [main] INFO  resources.base - ***End Session Starts here***
+15:59:21.286 [main] INFO  resources.base - 
+15:59:21.286 [main] INFO  resources.base - ***Archive Session Starts here***
+15:59:22.664 [main] INFO  resources.base - Logout Successful
+15:59:23.141 [main] INFO  resources.base - Window closed
+15:59:23.141 [main] INFO  resources.base - 

@@ -108,17 +108,6 @@ public class SessionData extends base {
 		{
 			System.out.println("Images are not Available");
 		}
-//		String imageCountElement = sessionDataPageO.getSessionDownloadImagesCount().getText();
-//		Thread.sleep(2000);
-//		int imagecount = Integer.parseInt(imageCountElement.trim());
-//		if(imagecount == 0)
-//		{
-//			
-//		}
-//		else
-//		{	
-//			
-//		}
 	//	sessionDataPageO.getSessionDownloadImages().click();
 	}
 
