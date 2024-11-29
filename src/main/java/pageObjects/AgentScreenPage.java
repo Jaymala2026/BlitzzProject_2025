@@ -14,7 +14,7 @@ public class AgentScreenPage {
 	By whatsNewCloseButton = By.xpath("/html/body/div/div[1]/div[3]");
 	By whatsNewOutsideClick = By.id("beamerOverlay");
 	By languageList = By.xpath("//*[@id='style-1']");
-	By scheduleSessionToggle = By.xpath("/html/body/div[4]/div/div/div[2]/div/div[3]/div/div[2]");
+	By scheduleSessionToggle = By.xpath("(//div[@class='on-off-switch collapsed disable-on-off-switch1'])[1]");
 	By scheduleSessionDateAndTime = By.xpath("//*[@id='kt_modal_10']/div/div/form/div[1]/div[4]/div[2]/div[2]");
 	By scheduleSessionStartDate = By.id("session-start-date");
 	By scheduleSessionStartDateIcon = By.id("fromdate");

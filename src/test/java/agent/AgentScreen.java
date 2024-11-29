@@ -291,11 +291,6 @@ public class AgentScreen extends base {
 
 			showMePageO.getReferenceField().sendKeys(ShowMe.getAlphaNumericString(n));
 			
-//			boolean isChecked = agentScreenPageO.getScheduleSessionToggle().isSelected();
-//	        Assert.assertFalse(isChecked);
-//		//	agentScreenPageO.getScheduleSessionToggle().click();
-//		    isChecked = agentScreenPageO.getScheduleSessionToggle().isSelected();
-//	        Assert.assertTrue(isChecked);
 	        agentScreenPageO.getScheduleSessionToggle().click();
 			showMePageO.getEnterSessionDetailsNextButton().click();
 

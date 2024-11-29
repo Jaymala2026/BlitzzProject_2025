@@ -3,16 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="agent.SessionData">
+      <class name="agent.AgentScreen">
         <methods>
-          <include name="sessionDownloadReport_SessionData"/>
-          <include name="sessionData_SessionData"/>
-          <include name="tearDown_SessionData"/>
-          <include name="sessionDownloadVideo_SessionData"/>
-          <include name="sessionDownloadImages_SessionData"/>
-          <include name="initializeAndLogin_SessionData"/>
+          <include name="tearDown_AgentScreen"/>
+          <include name="initializeAndLogin_AgentScreen"/>
+          <include name="createScheduledSession_AgentScreen"/>
         </methods>
-      </class> <!-- agent.SessionData -->
+      </class> <!-- agent.AgentScreen -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
