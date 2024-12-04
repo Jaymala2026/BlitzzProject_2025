@@ -14,6 +14,7 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.WindowType;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -121,55 +122,65 @@ public class ShowMe extends base {
 			System.out.println("Logs: Reference added");
 
 			showMePageO.getEnterSessionDetailsNextButton().click();
-
+			
+			invite_HomeScreen();
+			
 			log.info("New session created Successfully");
 			log.info("Invite pop-up shown");
 			System.out.println("Logs: New session created Successfully");
 			System.out.println("Logs: Invite pop-up shown");
+			
 
 		}
-		log.info("***Create Session Ends***");
-		System.out.println("Logs: ***Create Session Ends***");
+//		log.info("***Create Session Ends***");
+//		System.out.println("Logs: ***Create Session Ends***");
+
 
 	}
 
-	@Test(priority = 4000)
+	//@Test(priority = 4000)
 	public void invite_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Invite Starts here***");
 		System.out.println("");
 		System.out.println("Logs: ***Invite Starts here***");
+	//	ShowMePage showMePageO = new ShowMePage(driver);
 
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		iT = prop.getProperty("inviteType");
 
-		if (createNewSession == 0)
-			iT = "skipInvite";
+		if (createNewSession == 1) {
+			
+			switch (iT) {
+			case "sms":
+				System.out.println("Logs: *** SMS Invite Starts here***");
+				inviteGuestSMS();
+				log.info("Invited via SMS");
+				System.out.println("Logs: Invited via SMS");
+				break;
 
-		switch (iT) {
-		case "sms":
-			inviteGuestSMS();
-			log.info("Invited via SMS");
-			System.out.println("Logs: Invited via SMS");
-			break;
+			case "wa":
+				System.out.println("Logs: *** WhatsApp Invite Starts here***");
+				inviteGuestWA();
+				log.info("Invited via WhatsApp");
+				System.out.println("Logs: Invited via WhatsApp");
+				break;
 
-		case "wa":
-			inviteGuestWA();
-			log.info("Invited via WhatsApp");
-			System.out.println("Logs: Invited via WhatsApp");
-			break;
+			case "email":
+//				System.out.println("Logs: *** Email Invite Starts here***");
+				inviteGuestEmail();
+//				log.info("Invited via Email");
+//				System.out.println("Logs: Invited via Email");
+				break;
 
-		case "email":
-			inviteGuestEmail();
-			log.info("Invited via Email");
-			System.out.println("Logs: Invited via Email");
-			break;
+			case "skipInvite":
+				log.info("Skipping Invite as proceeding with existing Active Session");
+				System.out.println("Logs: Skipping Invite as proceeding with existing Active Session");
+				break;
+			}
 
-		case "skipInvite":
-			log.info("Skipping Invite as proceeding with existing Active Session");
-			System.out.println("Logs: Skipping Invite as proceeding with existing Active Session");
-			break;
 		}
+
 		log.info("***Invite Ends***");
 		System.out.println("Logs: ***Invite Ends***");
 	}
@@ -592,10 +603,11 @@ public class ShowMe extends base {
 	public void inviteGuestEmail() throws InterruptedException {
 		ShowMePage showMePageO = new ShowMePage(driver);
 
-		fetchGuestURL();
+//		fetchGuestURL();
 		showMePageO.getInviteMoreTab().click();
 		showMePageO.getInviteEmailTab().click();
-		showMePageO.getEmailField().sendKeys(prop.getProperty("guestEmail"));
+		WebElement element = showMePageO.getEmailField();
+		element.sendKeys(prop.getProperty("guestEmail"));
 		Thread.sleep(2000);
 		showMePageO.getEmailInviteAndJoinButton().click();
 
@@ -607,7 +619,7 @@ public class ShowMe extends base {
 		showMePageO.getInviteMoreTab().click();
 		showMePageO.getInviteOtherTab().click();
 
-		copyInvitation = showMePageO.getInviteOtherTabCopyInvitation().getText();
+		//copyInvitation = showMePageO.getInviteOtherTabCopyInvitation().getText();
 		copySessionCode = showMePageO.getInviteOtherTabCopySessionCode().getText();
 		copyLinkToShare = showMePageO.getInviteOtherTabCopyLinkToShare().getText();
 
@@ -892,8 +904,7 @@ public class ShowMe extends base {
 		int x = random.nextInt(400) - 200;
 		int y = random.nextInt(300) - 150;
 		System.out.println("Text Coordinates= " + x + " ," + y);
-		action.dragAndDropBy(showMePageO.getShowMeUploadMarkUpImage(), x, y).sendKeys("testing this").build()
-				.perform();
+		action.dragAndDropBy(showMePageO.getShowMeUploadMarkUpImage(), x, y).sendKeys("testing this").build().perform();
 		Thread.sleep(1000);
 	}
 

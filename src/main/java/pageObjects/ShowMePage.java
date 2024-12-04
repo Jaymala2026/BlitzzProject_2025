@@ -15,12 +15,12 @@ public class ShowMePage {
 	By copyGuestURL = By.xpath("//div[@title='Copy guest URL']//button[@class='btn action-link-btn btn-primary']");
 	By joinSessionAgentSide = By.xpath("//span[normalize-space()='Join Session']");
 
-	By inviteSmsTab = By.xpath("//*[@ng-click='getInviteType(supportConst.SMS)']");
+	By inviteSmsTab = By.xpath("//button[@id='invite-sms-tab']");
 	By smsCountryDropDown = By.xpath("//*[@id='smsInviteForm']/div[1]/div[2]/div[1]/div[1]/div/div/div/div[2]");
-	By smsCountry = By.xpath("//*[@id='iti-0__country-listbox']/li[@data-country-code='in']");
-	By smsNumber = By.name("smsnum");
-	By smsInviteAndJoinButton = By.xpath("//*[@id='inviteAndJoinBtnSMS']");
-	By smsInviteButton = By.xpath("//*[@id='inviteBtnSMS']");
+	By smsCountry = By.xpath("//*[@id=\"invite-sms\"]/div/div[1]/div[2]/div/div/div/ul/li[80]/span[2]");
+	By smsNumber = By.xpath("//input[@id='numberInput']");
+	By smsInviteAndJoinButton = By.xpath("//button[@id='messageActionButton']");
+	By smsInviteButton = By.xpath("//div[@class='guest-invite-footer']//div[2]");
 	By smsSendLink = By.id("sendLinkSMS");
 
 	By inviteWaTab = By.xpath("//*[@ng-click='getInviteType(supportConst.WhatsApp)']");
@@ -31,20 +31,19 @@ public class ShowMePage {
 	By waInviteButton = By.id("inviteBtnWhatsApp");
 	By waSendLink = By.id("sendLinkWhatsApp");
 
-	By inviteMoreTab = By.xpath("//*[@id='tabfocus']");
+	By inviteMoreTab = By.xpath("//button[@id='sendcodetabnav']");
 	By invitePopUpCloseButton = By.xpath("//button[@class='btn-close']");
 	
-
-	By inviteEmailTab = By.linkText("Invite by Email");
-	By emailField = By.name("userinvemail");
-	By emailInviteAndJoinButton = By.id("inviteAndJoinBtnEMAIL");
-	By emailInviteButton = By.id("inviteBtnEMAIL");
+	By inviteEmailTab = By.xpath("//button[@id='invite-email-tab']");
+	By emailField = By.xpath("//*[@id='emailInput']");
+	By emailInviteAndJoinButton = By.id("//button[normalize-space()='Invite and Join']");
+	By emailInviteButton = By.xpath("//button[normalize-space()='Invite and Join']");
 	By emailSendLink = By.id("inviteAndJoinBtnEMAIL");
 
-	By inviteOtherTab = By.linkText("Other");
-	By inviteOtherTabCopyInvitation = By.xpath("//*[@id='invitationMsg']/p");
-	By inviteOtherTabCopySessionCode = By.xpath("//*[@id='invitationCode']/p");
-	By inviteOtherTabCopyLinkToShare = By.xpath("//*[@id='invitationLink']/p");
+	By inviteOtherTab = By.xpath("//button[@id='invite-other-tab']");
+	By inviteOtherTabCopyInvitation = By.xpath("//h4[normalize-space()='Copy invitation']");
+	By inviteOtherTabCopySessionCode = By.xpath("//h4[normalize-space()='Copy session code']");
+	By inviteOtherTabCopyLinkToShare = By.xpath("//h4[normalize-space()='Copy link to share']");
 
 	By wholeShowMeScreen = By.xpath("/html/body/div[3]/div[6]/div[1]/div[2]/div/div/div/div[3]/div/div[4]");
 	By sessionTimer = By.xpath("//*[@id='meetingInfoIcon']/div[2]/button");
