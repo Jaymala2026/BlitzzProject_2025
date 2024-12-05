@@ -167,10 +167,10 @@ public class ShowMe extends base {
 				break;
 
 			case "email":
-//				System.out.println("Logs: *** Email Invite Starts here***");
+				System.out.println("Logs: *** Email Invite Starts here***");
 				inviteGuestEmail();
-//				log.info("Invited via Email");
-//				System.out.println("Logs: Invited via Email");
+				log.info("Invited via Email");
+				System.out.println("Logs: Invited via Email");
 				break;
 
 			case "skipInvite":

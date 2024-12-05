@@ -71,7 +71,7 @@ public class SelfSignUpFlow extends base {
 
 		emailFinal = email;
 
-		int i = 30;
+		int i = 100;
 
 		do {
 			signUpPageO.getSignUpEmail().clear();
@@ -80,6 +80,8 @@ public class SelfSignUpFlow extends base {
 			System.out.println("Logs: Fetching Self SignUp email");
 
 			signUpPageO.getSignUpEmail().sendKeys(emailFinal);
+			
+			System.out.println("***" + emailFinal +"***");
 
 			log.info("Typing email");
 			System.out.println("Logs: Typing email");
@@ -91,6 +93,8 @@ public class SelfSignUpFlow extends base {
 
 			Thread.sleep(2000);
 			header = signUpPageO.getSignUpEmailInvalidHeader().getText();
+			
+			System.out.println("***" + header + "***");
 
 			log.info("Fetching header text");
 			System.out.println("Logs: Fetching header text");
@@ -98,7 +102,7 @@ public class SelfSignUpFlow extends base {
 			switch (header) {
 			// Case for Invalid email/ID
 			case "Invalid Email or User ID":
-				//[remove pop-up new follow ]signUpPageO.getSignUpEmailInvalidHeaderDismissButton().click();
+				signUpPageO.getSignUpEmailInvalidHeaderDismissButton().click();
 				emailSplit = email.split("@");
 				emailFinal = emailSplit[0] + "+" + i + "@" + emailSplit[1];
 				i++;
