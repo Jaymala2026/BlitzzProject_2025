@@ -5,9 +5,9 @@
     <classes>
       <class name="agent.ShowMe">
         <methods>
+          <include name="disconnectSession_HomeScreen"/>
           <include name="initializeAndLogin_HomeScreen"/>
           <include name="tearDown_HomeScreen"/>
-          <include name="createSession_HomeScreen"/>
         </methods>
       </class> <!-- agent.ShowMe -->
     </classes>

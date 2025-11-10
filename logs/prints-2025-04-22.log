@@ -1,0 +1,8 @@
+16:55:13.651 [main] INFO  resources.base - ***Validate Billing URL Ends***
+16:55:13.667 [main] INFO  resources.base - 
+16:55:13.667 [main] INFO  resources.base - ***Create Scheduled Session Starts here***
+16:55:13.821 [main] INFO  resources.base - All session list shown
+16:55:24.995 [main] INFO  resources.base - 
+16:55:24.995 [main] INFO  resources.base - ***Fetch Time and Date of Scheduled session Starts here***
+16:55:25.089 [main] INFO  resources.base - 
+16:55:25.090 [main] INFO  resources.base - ***Fetch all Session ID Starts here***

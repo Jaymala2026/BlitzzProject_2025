@@ -58,8 +58,9 @@ public class FilterAndSortBy extends base {
 		log.info("***Session Filter starts***");
 		System.out.println("");
 		System.out.println("***Session Filter starts***");
+		Thread.sleep(2000);
 
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+//		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		filterAndSortByPageO.getSessionFilter().click();
 		List<WebElement> sessionFilterOptions = filterAndSortByPageO.getSessionFilterAllOptions();
@@ -70,7 +71,7 @@ public class FilterAndSortBy extends base {
 			Thread.sleep(3000);
 			log.info("Session filter loads");
 			System.out.println("***Session filter loads***");
-		//	filterAndSortByPageO.getSessionFilter().click();
+			filterAndSortByPageO.getSessionFilter().click();
 
 			Thread.sleep(2000);
 
@@ -79,10 +80,12 @@ public class FilterAndSortBy extends base {
 				log.info("Session Filter ALL: IN");
 				System.out.println("***Session Filter ALL: IN***");
 
-				Thread.sleep(2000);
-			//	filterAndSortByPageO.getSessionFilter().click();
+				
+				filterAndSortByPageO.getSessionFilter().click();
 				System.out.println("***Open Session Filter***");
 				filterAndSortByPageO.getSessionFilterOptionsAll().click();
+				log.info("All session filter clicked");
+				Thread.sleep(2000);
 				infiniteScroll();
 
 				log.info("ALL Infinite Scroll Completed");
@@ -90,7 +93,7 @@ public class FilterAndSortBy extends base {
 
 				Thread.sleep(2000);
 
-				//System.out.println("Total number of Sessions = " + filterAndSortByPageO.getSessionList().size());
+				System.out.println("Total number of Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ALL: OUT");
 				System.out.println("***Session Filter ALL: OUT***");
 
@@ -111,7 +114,7 @@ public class FilterAndSortBy extends base {
 
 				Thread.sleep(2000);
 
-				//System.out.println("Total number of Active Sessions = " + filterAndSortByPageO.getSessionList().size());
+				System.out.println("Total number of Active Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ACTIVE: OUT");
 				System.out.println("Session Filter ACTIVE: OUT");
 			}
@@ -131,7 +134,7 @@ public class FilterAndSortBy extends base {
 
 				Thread.sleep(2000);
 
-				//System.out.println("Total number of Upcoming Sessions = " + filterAndSortByPageO.getSessionList().size());
+				System.out.println("Total number of Upcoming Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter UPCOMING: OUT");
 				// System.out.println("Session Filter UPCOMING: OUT");
 			}
@@ -151,7 +154,7 @@ public class FilterAndSortBy extends base {
 
 				Thread.sleep(2000);
 
-				//System.out.println("Total number of Closed Sessions = " + filterAndSortByPageO.getSessionList().size());
+				System.out.println("Total number of Closed Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter CLOSED: OUT");
 				System.out.println("Session Filter CLOSED: OUT");
 			}
@@ -171,7 +174,7 @@ public class FilterAndSortBy extends base {
 
 				Thread.sleep(2000);
 
-				//System.out.println("Total number of Archived Sessions = " + filterAndSortByPageO.getSessionList().size());
+				System.out.println("Total number of Archived Sessions = " + filterAndSortByPageO.getSessionList().size());
 				log.info("Session Filter ARCHIVED: OUT");
 				System.out.println("Session Filter ARCHIVED: OUT");
 			}
@@ -187,6 +190,7 @@ public class FilterAndSortBy extends base {
 		log.info("***Sort By***");
 		System.out.println("");
 		System.out.println("***Sort By***");
+		Thread.sleep(2000);
 
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		filterAndSortByPageO.getSessionFilter().click();

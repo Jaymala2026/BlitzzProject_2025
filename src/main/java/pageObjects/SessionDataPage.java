@@ -11,15 +11,18 @@ public class SessionDataPage {
 	By sessionAllData = By.id("showSessionDetails");
 	By sessionDetailsTab = By.xpath("//span[normalize-space()='Details']");
 	By sessionDetailsTabID = By.xpath("//div[@class='session-detail-top-code']");
+	
+	By firstSessionID = By.xpath("//*[@class=\"session-detail-top-code\"]");
+	
 	By sessionDetailsTabReference = By.xpath("//div[@class='session-reference']");
 	By sessionDetailsTabCP = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[1]/p");
 	By sessionDetailsTabAssignTo = By.id("session-user-filter");
 	By sessionDetailsTabDuration = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[3]/p/span");
 	By sessionDetailsTabCreatedOn = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[4]/p/span");
-	By sessionDetailsEndSessionButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]");
+	By sessionDetailsEndSessionButton = By.xpath("//*[@class=\"btn btn-light-grey\"]");
 	By sessionDetailsTabSessionID = By.xpath("//div[@class='session-detail-top-code']");
 	By sessionDetailsTabSessionScheduleTime = By.xpath("//*[@id=\"session-detail\"]/div/div[1]/div[2]/div/div[4]/p/span");
-	By sessionDetailsTabSessionArchiveButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]/button");
+	By sessionDetailsTabSessionArchiveButton = By.xpath("//*[@id=\"session-detail\"]/div/div[2]/div/div[1]");
 	By sessionDetailsTabSessionArchivePopUpArchiveButton = By.xpath("//button[normalize-space()='Archive Session']");
 
 	By sessionNotesTab = By.xpath("//*[@id=\"myTab\"]/li[2]/button");
@@ -87,6 +90,10 @@ public class SessionDataPage {
 
 	public WebElement getSessionDetailsTabID() {
 		return driver.findElement(sessionDetailsTabID);
+	}
+	
+	public WebElement getFirstSessionID() {
+		return driver.findElement(firstSessionID);
 	}
 
 	public WebElement getSessionDetailsTabReference() {

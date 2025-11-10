@@ -1,0 +1,8 @@
+18:39:42.587 [main] INFO  resources.base - Video started
+18:39:45.769 [main] INFO  resources.base - Photo 1 taken
+18:39:54.896 [main] INFO  resources.base - Photo 2 taken
+18:40:04.113 [main] INFO  resources.base - Photo 3 taken
+18:40:13.515 [main] INFO  resources.base - Video ended
+18:40:13.515 [main] INFO  resources.base - ***Perform Take Photo from Video Ends***
+18:40:13.522 [main] INFO  resources.base - 
+18:40:13.522 [main] INFO  resources.base - ***Perform Image Upload from Device starts here***

@@ -93,14 +93,17 @@ public class base {
 	public void infiniteScroll() throws InterruptedException {
 		FilterAndSortByPage filterAndSortByPageO = new FilterAndSortByPage(driver);
 		Actions action = new Actions(driver);
+		log.info("scroll session list starts");
 		int count = filterAndSortByPageO.getSessionList().size();
+		
 		if (filterAndSortByPageO.getSessionList().size() == 0) {
 			
+			log.info("scroll session list starts to check the sessions");	
 		} else {
 			Thread.sleep(2000);
 			for (int j = 1; j <= count; j++) {
 				j = count;
-
+				log.info("scroll session list with condition check");
 				Thread.sleep(4000);
 				filterAndSortByPageO.getSessionList().get(j - 1).click();
 				Thread.sleep(4000);

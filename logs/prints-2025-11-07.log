@@ -1,0 +1,8 @@
+17:25:18.100 [main] INFO  resources.base - Chat 1sent
+17:25:24.295 [main] INFO  resources.base - Chat 2sent
+17:25:27.371 [main] INFO  resources.base - Chat sent
+17:25:27.371 [main] INFO  resources.base - ***Perform Chat Ends***
+17:25:27.374 [main] INFO  resources.base - 
+17:25:27.375 [main] INFO  resources.base - ***Perform Image Upload from Device starts here***
+17:25:37.668 [main] INFO  resources.base - Key Pressed: Ctrl+V
+17:25:39.696 [main] INFO  resources.base - Key Released: Ctrl+V

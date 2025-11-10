@@ -18,8 +18,8 @@ public class LoginScreenPage {
 //	By languageAll = By.xpath("//*[@id='style-1']/li");
 	
 	By signUp = By.cssSelector("a[href*='login']");
-	By title = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[1]/h3");
-	By navBar = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div[4]/div[1]");
+	By title = By.xpath("//h3[text()='Sign In']");				//changed
+	By navBar = By.xpath("(//div[@class='have-an-account text-center'])[1]");	//changed
 	By languageButton = By.id("dropdownMenuButton1");
 	By languageAll = By.xpath("//div[@class='dropdown-menu-in available-language-list custom-scroll-div-thin']");
 

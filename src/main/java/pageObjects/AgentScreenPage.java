@@ -10,7 +10,9 @@ public class AgentScreenPage {
 	public WebDriver driver;
 	
 	By welcomeText = By.cssSelector("div[class='session-welcome-text'] p");
-	By whatsNew = By.xpath("//button[@data-testid='whatsNewButton']");
+//	By whatsNew = By.xpath("//button[@data-testid='whatsNewButton']");
+	
+	By whatsNew = By.xpath("//*[text()=\"What's new\"]");
 	By whatsNewCloseButton = By.xpath("/html/body/div/div[1]/div[3]");
 	By whatsNewOutsideClick = By.id("beamerOverlay");
 	By languageList = By.xpath("//*[@id='style-1']");
@@ -30,7 +32,7 @@ public class AgentScreenPage {
 	By scheduleSessionEndTime = By.id("session-end-time");
 	By scheduleSessionEndTimeIcon = By.id("totime");
 	By scheduleSessionEndTimeContainer = By.id("session-end-time-container");
-//	
+	
 
 //	By welcomeText = By.cssSelector("div[class='session-welcome-text'] p");
 //	By whatsNew = By.xpath("//button[@data-testid='whatsNewButton']");

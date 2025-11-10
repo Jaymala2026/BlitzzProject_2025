@@ -28,7 +28,7 @@ public class SignUpPage {
 //	By forgotPasswordResetPopUpSendButton = By.xpath("//*[@id='kt_modal_login']/div/div/form/div[2]/button[2]");
 
 	
-	By signUp = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div[4]/div[1]/a");
+	By signUp = By.xpath("//a[text()='Sign up']");			//changed
 	By signUpEmail = By.xpath("//input[@placeholder='Enter your work email or userid']");
 	By signUpEmailSubmit = By.xpath("//*[@id=\"root\"]/div[2]/div[2]/div/div/form/div[3]/div");
 	By signUpEmailInvalidHeader = By.xpath("//h5[normalize-space()='Invalid Email or User ID']");

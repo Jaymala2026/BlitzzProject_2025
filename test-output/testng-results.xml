@@ -1,42 +1,76 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="3" total="4" passed="0" failed="1" skipped="0">
+<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2024-12-04T18:37:56 IST" name="Default suite" finished-at="2024-12-04T18:42:18 IST" duration-ms="261847">
+  <suite started-at="2025-11-10T15:45:04 IST" name="Default suite" finished-at="2025-11-10T15:51:56 IST" duration-ms="411507">
     <groups>
     </groups>
-    <test started-at="2024-12-04T18:37:56 IST" name="Default test" finished-at="2024-12-04T18:42:18 IST" duration-ms="261847">
+    <test started-at="2025-11-10T15:45:04 IST" name="Default test" finished-at="2025-11-10T15:51:56 IST" duration-ms="411507">
       <class name="agent.ShowMe">
-        <test-method is-config="true" signature="initializeAndLogin_HomeScreen()[pri:0, instance:agent.ShowMe@cf65451]" started-at="2024-12-04T18:37:56 IST" name="initializeAndLogin_HomeScreen" finished-at="2024-12-04T18:38:12 IST" duration-ms="15838" status="PASS">
+        <test-method is-config="true" signature="initializeAndLogin_HomeScreen()[pri:0, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:45:04 IST" name="initializeAndLogin_HomeScreen" finished-at="2025-11-10T15:45:23 IST" duration-ms="18241" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initializeAndLogin_HomeScreen -->
-        <test-method signature="createSession_HomeScreen()[pri:2000, instance:agent.ShowMe@cf65451]" started-at="2024-12-04T18:38:12 IST" name="createSession_HomeScreen" finished-at="2024-12-04T18:42:17 IST" duration-ms="245166" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchElementException">
+        <test-method signature="createSession_HomeScreen()[pri:2000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:45:23 IST" name="createSession_HomeScreen" finished-at="2025-11-10T15:45:41 IST" duration-ms="18641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createSession_HomeScreen -->
+        <test-method signature="invite_HomeScreen()[pri:4000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:45:41 IST" name="invite_HomeScreen" finished-at="2025-11-10T15:46:14 IST" duration-ms="32897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invite_HomeScreen -->
+        <test-method signature="joinGuestAndAgentGuestSide_HomeScreen()[pri:6000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:46:14 IST" name="joinGuestAndAgentGuestSide_HomeScreen" finished-at="2025-11-10T15:48:27 IST" duration-ms="132484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- joinGuestAndAgentGuestSide_HomeScreen -->
+        <test-method signature="performTakePhotoFromVideoGuestSide_HomeScreen()[pri:8000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:48:27 IST" name="performTakePhotoFromVideoGuestSide_HomeScreen" finished-at="2025-11-10T15:49:04 IST" duration-ms="37166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performTakePhotoFromVideoGuestSide_HomeScreen -->
+        <test-method signature="performTakePhotoFromScreenShareGuestSide_HomeScreen()[pri:10000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:49:04 IST" name="performTakePhotoFromScreenShareGuestSide_HomeScreen" finished-at="2025-11-10T15:49:44 IST" duration-ms="40104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performTakePhotoFromScreenShareGuestSide_HomeScreen -->
+        <test-method signature="performChat_HomeScreen()[pri:12000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:49:44 IST" name="performChat_HomeScreen" finished-at="2025-11-10T15:50:14 IST" duration-ms="29543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performChat_HomeScreen -->
+        <test-method signature="performUploadPhotoFromDeviceGuestSide_HomeScreen()[pri:14000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:50:14 IST" name="performUploadPhotoFromDeviceGuestSide_HomeScreen" finished-at="2025-11-10T15:51:05 IST" duration-ms="51893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performUploadPhotoFromDeviceGuestSide_HomeScreen -->
+        <test-method signature="performUploadPhotoFromCameraGuestSide_HomeScreen()[pri:16000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:51:05 IST" name="performUploadPhotoFromCameraGuestSide_HomeScreen" finished-at="2025-11-10T15:51:45 IST" duration-ms="39818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- performUploadPhotoFromCameraGuestSide_HomeScreen -->
+        <test-method signature="disconnectSession_HomeScreen()[pri:22000, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:51:45 IST" name="disconnectSession_HomeScreen" finished-at="2025-11-10T15:51:46 IST" duration-ms="534" status="FAIL">
+          <exception class="org.openqa.selenium.StaleElementReferenceException">
             <message>
-              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#inviteAndJoinBtnEMAIL"}
-  (Session info: chrome=131.0.6778.86)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[stale element reference: stale element not found in the current frame
+  (Session info: chrome=141.0.7390.76)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
 Build info: version: '4.25.0', revision: '8a8aea2337'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [113850c7730c4e9f3e446a5bc2c3631e, findElement {using=id, value=inviteAndJoinBtnEMAIL}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 131.0.6778.86, chrome: {chromedriverVersion: 131.0.6778.87 (ce31cae94873..., userDataDir: C:\Users\LE-110\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60102}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60102/devtoo..., se:cdpVersion: 131.0.6778.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 113850c7730c4e9f3e446a5bc2c3631e]]>
+Command: [2bdf7d480f90cb7a16c8416d7c1758e2, clickElement {id=f.BA17E5F525C705EE149A9D49064FF930.d.9CCCA91D05F3B097D1E4CFD447BF4028.e.269}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.76, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\LF-144\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61575}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61575/devtoo..., se:cdpVersion: 141.0.7390.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (2bdf7d480f90cb7a16c8416d7c1758e2)] -> xpath: //button[@data-testid='endCallBtn']]
+Session ID: 2bdf7d480f90cb7a16c8416d7c1758e2]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#inviteAndJoinBtnEMAIL"}
-  (Session info: chrome=131.0.6778.86)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+              <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=141.0.7390.76)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
 Build info: version: '4.25.0', revision: '8a8aea2337'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [113850c7730c4e9f3e446a5bc2c3631e, findElement {using=id, value=inviteAndJoinBtnEMAIL}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 131.0.6778.86, chrome: {chromedriverVersion: 131.0.6778.87 (ce31cae94873..., userDataDir: C:\Users\LE-110\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60102}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60102/devtoo..., se:cdpVersion: 131.0.6778.86, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 113850c7730c4e9f3e446a5bc2c3631e
+Command: [2bdf7d480f90cb7a16c8416d7c1758e2, clickElement {id=f.BA17E5F525C705EE149A9D49064FF930.d.9CCCA91D05F3B097D1E4CFD447BF4028.e.269}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.76, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\LF-144\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61575}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61575/devtoo..., se:cdpVersion: 141.0.7390.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (2bdf7d480f90cb7a16c8416d7c1758e2)] -> xpath: //button[@data-testid='endCallBtn']]
+Session ID: 2bdf7d480f90cb7a16c8416d7c1758e2
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
 at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
 at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -44,14 +78,9 @@ at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.ja
 at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
 at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
 at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
-at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
-at pageObjects.ShowMePage.getEmailInviteAndJoinButton(ShowMePage.java:351)
-at agent.ShowMe.inviteGuestEmail(ShowMe.java:612)
-at agent.ShowMe.invite_HomeScreen(ShowMe.java:171)
-at agent.ShowMe.createSession_HomeScreen(ShowMe.java:126)
+at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
+at agent.ShowMe.disconnectSession_HomeScreen(ShowMe.java:554)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
@@ -80,11 +109,74 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          </exception> <!-- org.openqa.selenium.StaleElementReferenceException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createSession_HomeScreen -->
-        <test-method is-config="true" signature="tearDown_HomeScreen()[pri:0, instance:agent.ShowMe@cf65451]" started-at="2024-12-04T18:42:17 IST" name="tearDown_HomeScreen" finished-at="2024-12-04T18:42:18 IST" duration-ms="784" status="PASS">
+        </test-method> <!-- disconnectSession_HomeScreen -->
+        <test-method is-config="true" signature="tearDown_HomeScreen()[pri:0, instance:agent.ShowMe@3d3ba765]" started-at="2025-11-10T15:51:46 IST" name="tearDown_HomeScreen" finished-at="2025-11-10T15:51:56 IST" duration-ms="10078" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"xpath","selector":"//button[@data-testid='homeBtn']"}
+  (Session info: chrome=141.0.7390.76)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2bdf7d480f90cb7a16c8416d7c1758e2, findElement {using=xpath, value=//button[@data-testid='homeBtn']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.76, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\LF-144\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61575}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61575/devtoo..., se:cdpVersion: 141.0.7390.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2bdf7d480f90cb7a16c8416d7c1758e2]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@data-testid='homeBtn']"}
+  (Session info: chrome=141.0.7390.76)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [2bdf7d480f90cb7a16c8416d7c1758e2, findElement {using=xpath, value=//button[@data-testid='homeBtn']}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.76, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\LF-144\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61575}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61575/devtoo..., se:cdpVersion: 141.0.7390.76, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 2bdf7d480f90cb7a16c8416d7c1758e2
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+at pageObjects.ShowMePage.getHomescreenButtonAgent_AfterSessionEnd(ShowMePage.java:398)
+at agent.ShowMe.tearDown_HomeScreen(ShowMe.java:578)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:62)
+at org.testng.internal.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:385)
+at org.testng.internal.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:321)
+at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:637)
+at org.testng.TestRunner.afterRun(TestRunner.java:877)
+at org.testng.TestRunner.run(TestRunner.java:599)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown_HomeScreen -->

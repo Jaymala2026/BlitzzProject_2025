@@ -1,0 +1,7 @@
+16:34:57.858 [main] INFO  resources.base - ***Driver is initialized***
+16:35:09.835 [main] INFO  resources.base - Navigated to Self SignUp page
+16:35:09.894 [main] INFO  resources.base - Window maximized
+16:35:09.894 [main] INFO  resources.base - ***Driver initialization ends***
+16:35:09.927 [main] INFO  resources.base - 
+16:35:09.927 [main] INFO  resources.base - ***Credit based Sign Up flow***
+16:35:10.240 [main] INFO  resources.base - Email entered and navigated to confirmation code screen

@@ -13,6 +13,8 @@ import java.util.Random;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.By;
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.StaleElementReferenceException;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.WindowType;
@@ -24,6 +26,7 @@ import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
 import pageObjects.FilterAndSortByPage;
+import pageObjects.LogoutPage;
 import pageObjects.ShowMePage;
 import resources.base;
 
@@ -64,7 +67,6 @@ public class ShowMe extends base {
 		log.info("***Driver initialization ends***");
 		System.out.println("Logs: Login Successful");
 		System.out.println("Logs: ***Driver initialization ends***");
-
 	}
 
 	@Test(priority = 2000)
@@ -93,11 +95,14 @@ public class ShowMe extends base {
 		if (filterAndSortByPageO.getSessionList().size() > 0) {
 			log.info("Checks for existing Active Session");
 			System.out.println("Logs: Checks for existing Active Session");
+			Thread.sleep(3000);
 
 			createNewSession = 0;
 			filterAndSortByPageO.getSessionList().get(0).click();
+			log.info("click on the first active session");
 			Thread.sleep(2000);
 			showMePageO.getCopyGuestURL().click();
+			
 			Thread.sleep(2000);
 			showMePageO.getCopyGuestURL().click();
 
@@ -122,29 +127,24 @@ public class ShowMe extends base {
 			System.out.println("Logs: Reference added");
 
 			showMePageO.getEnterSessionDetailsNextButton().click();
+			fetchGuestURL();
 			
-			invite_HomeScreen();
+//			invite_HomeScreen();
 			
 			log.info("New session created Successfully");
 			log.info("Invite pop-up shown");
 			System.out.println("Logs: New session created Successfully");
 			System.out.println("Logs: Invite pop-up shown");
-			
-
-		}
-//		log.info("***Create Session Ends***");
-//		System.out.println("Logs: ***Create Session Ends***");
-
-
+			}
 	}
 
-	//@Test(priority = 4000)
-	public void invite_HomeScreen() throws InterruptedException {
+	@Test(priority = 4000)
+		public void invite_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Invite Starts here***");
 		System.out.println("");
 		System.out.println("Logs: ***Invite Starts here***");
-	//	ShowMePage showMePageO = new ShowMePage(driver);
+		ShowMePage showMePageO = new ShowMePage(driver);
 
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		iT = prop.getProperty("inviteType");
@@ -192,13 +192,13 @@ public class ShowMe extends base {
 		System.out.println("");
 		System.out.println("Logs: ***Join Guest and Agent Starts here***");
 
-		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(30));
 		driver.switchTo().newWindow(WindowType.TAB);
 
 		log.info("Open new Tab window");
 		System.out.println("Logs: Open new Tab window");
 
-		if (createNewSession == 0) {
+		if (createNewSession == 1) {
 			Robot robot = new Robot();
 			Toolkit.getDefaultToolkit().getSystemClipboard();
 
@@ -280,7 +280,7 @@ public class ShowMe extends base {
 		System.out.println("Logs: ***Join Guest and Agent Ends***");
 	}
 
-//	@Test(priority = 8000)
+	@Test(priority = 8000)
 	public void performTakePhotoFromVideoGuestSide_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Perform Take Photo from Video Starts here***");
@@ -312,7 +312,7 @@ public class ShowMe extends base {
 		System.out.println("Logs: ***Perform Take Photo from Video Ends***");
 	}
 
-//	@Test(priority = 10000)
+	@Test(priority = 10000)
 	public void performTakePhotoFromScreenShareGuestSide_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Perform Take Photo from ScreenShare Starts here***");
@@ -345,7 +345,7 @@ public class ShowMe extends base {
 		System.out.println("Logs: ***Perform Take Photo from ScreenShare Ends***");
 	}
 
-//	@Test(priority = 12000)
+	@Test(priority = 12000)
 	public void performChat_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Perform Chat Starts***");
@@ -378,19 +378,21 @@ public class ShowMe extends base {
 			Thread.sleep(2000);
 			showMePageO.getShowMeUploadFromDeviceButton().click();
 			Thread.sleep(2000);
+			
 			getUploadFile();
-//			getUploadPerformMarkUp();
+			getUploadPerformMarkUp();
 			Thread.sleep(3000);
+			//xpath issue...
 			showMePageO.getShowMeUploadMarkUpUploadButton().click();
 			new WebDriverWait(driver, Duration.ofMinutes(1)).until(ExpectedConditions.elementToBeClickable(
-					By.xpath("/html/body/div[3]/div[6]/div[2]/div[7]/div/div/div[3]/div[2]/div[2]/button")));
+					By.xpath("//button[.//span[text()='Done']]")));
 			showMePageO.getShowMeUploadMarkUpDoneButton().click();
 		}
 		log.info("***Perform Image Upload from Device ends***");
 		System.out.println("Logs: ***Perform Image Upload from Device ends***");
 	}
 
-//	@Test(priority = 16000)
+	@Test(priority = 16000)
 	public void performUploadPhotoFromCameraGuestSide_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Perform Image Upload from Camera starts***");
@@ -424,7 +426,7 @@ public class ShowMe extends base {
 
 			showMePageO.getShowMeUploadMarkUpUploadButton().click();
 			new WebDriverWait(driver, Duration.ofMinutes(1)).until(ExpectedConditions.elementToBeClickable(
-					By.xpath("/html/body/div[3]/div[6]/div[2]/div[7]/div/div/div[3]/div[2]/div[2]/button")));
+					By.xpath("//button[.//span[text()='Done']]")));
 			showMePageO.getShowMeUploadMarkUpDoneButton().click();
 
 			log.info("***Perform Image Upload from Camera ends***");
@@ -544,14 +546,24 @@ public class ShowMe extends base {
 
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		ShowMePage showMePageO = new ShowMePage(driver);
+		
+		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+		WebElement disconnectBtn = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath("//button[@data-testid='endCallBtn']")));
+		// Use JS to click to bypass intercept issues
+		((JavascriptExecutor) driver).executeScript("arguments[0].click();", disconnectBtn);
 		showMePageO.getShowMeDisconnectSession().click();
 
 		log.info("Session disconnected");
 		System.out.println("Logs: Session disconnected");
+		
+		 // Switch to parent window
+	    ArrayList<String> sessionWindows = new ArrayList<>(driver.getWindowHandles());
+	    driver.switchTo().window(sessionWindows.get(0));
+	    
+	    // Wait for home screen button to be ready before clicking
+	    wait.until(ExpectedConditions.elementToBeClickable(showMePageO.getHomescreenButtonSessionEnd())).click();
 
-		ArrayList<String> sessionWindows = new ArrayList<String>(driver.getWindowHandles());
-		driver.switchTo().window(sessionWindows.get(0));
-		showMePageO.getHomescreenButtonSessionEnd().click();
+	    // showMePageO.getHomescreenButtonSessionEnd().click();
 
 		log.info("HomeScreen shown");
 		log.info("***Disconnect Session Ends***");
@@ -561,6 +573,9 @@ public class ShowMe extends base {
 
 	@AfterTest
 	public void tearDown_HomeScreen() throws IOException {
+		// click Home Sreen button...
+		ShowMePage showMePage0 = new ShowMePage(driver);
+		showMePage0.getHomescreenButtonAgent_AfterSessionEnd().click();
 		logOutAgent();
 
 		log.info("Logout Successful");
@@ -576,19 +591,27 @@ public class ShowMe extends base {
 		System.out.println("Logs: ***HomeScreen Ends here***");
 	}
 
-	public void inviteGuestSMS() {
+	public void inviteGuestSMS() throws InterruptedException {
 		ShowMePage showMePageO = new ShowMePage(driver);
 
 		fetchGuestURL();
+		Thread.sleep(10000);
 		showMePageO.getInviteSmsTab().click();
-		showMePageO.getSmsCountryDropDown().click();
-		showMePageO.getSmsCountry().click();
+		Thread.sleep(20000);
+//		showMePageO.getSmsCountryDropDown().click();
+//		Thread.sleep(30000);
+//		
+//		showMePageO.getSmsCountry().click();
 		showMePageO.getSmsNumber().sendKeys(prop.getProperty("number"));
 		showMePageO.getSmsInviteAndJoinButton().click();
+		}
 
+	private By getSmsCountry() {
+		// TODO Auto-generated method stub
+		return null;
 	}
 
-	public void inviteGuestWA() {
+	public void inviteGuestWA() throws InterruptedException {
 		ShowMePage showMePageO = new ShowMePage(driver);
 
 		fetchGuestURL();
@@ -603,7 +626,7 @@ public class ShowMe extends base {
 	public void inviteGuestEmail() throws InterruptedException {
 		ShowMePage showMePageO = new ShowMePage(driver);
 
-//		fetchGuestURL();
+		fetchGuestURL();
 		showMePageO.getInviteMoreTab().click();
 		showMePageO.getInviteEmailTab().click();
 		WebElement element = showMePageO.getEmailField();
@@ -613,16 +636,16 @@ public class ShowMe extends base {
 
 	}
 
-	public void fetchGuestURL() {
+	public void fetchGuestURL() throws InterruptedException {
 		ShowMePage showMePageO = new ShowMePage(driver);
-
+		Thread.sleep(2000);
 		showMePageO.getInviteMoreTab().click();
 		showMePageO.getInviteOtherTab().click();
 
 		//copyInvitation = showMePageO.getInviteOtherTabCopyInvitation().getText();
-		copySessionCode = showMePageO.getInviteOtherTabCopySessionCode().getText();
-		copyLinkToShare = showMePageO.getInviteOtherTabCopyLinkToShare().getText();
-
+//		copySessionCode = showMePageO.getInviteOtherTabCopySessionCode().getText();
+//		copyLinkToShare = showMePageO.getInviteOtherTabCopyLinkToShare().getText();
+		showMePageO.getInviteOtherTabCopyLinkToShare().click();
 	}
 
 	public void showMeVideo() throws InterruptedException {
@@ -703,9 +726,10 @@ public class ShowMe extends base {
 
 	public void getUploadFile() throws AWTException, InterruptedException, IOException {
 		Robot robot = new Robot();
-		StringSelection filePath = new StringSelection(
-				"https://blitzz.co/hs-fs/hubfs/2021%20Website/Images/Logo-195x64-.png");
+		StringSelection filePath = new StringSelection("C:\\Users\\LF-144\\OneDrive\\Logo.png");
 		Toolkit.getDefaultToolkit().getSystemClipboard().setContents(filePath, null);
+		
+		Thread.sleep(1000);
 
 		robot.keyPress(KeyEvent.VK_CONTROL);
 		Thread.sleep(1000);

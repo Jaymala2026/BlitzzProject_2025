@@ -8,18 +8,25 @@ public class ShowMePage {
 
 	public WebDriver driver;
 	
-	By newSessionButton = By.xpath("//*[@id=\"root\"]/div[4]/div[2]/div/div/div/div/button");
-	By referenceField = By.xpath("//input[@placeholder='Add Title/Reference']");
-	By enterSessionDetailsNextButton = By.xpath("//button[normalize-space()='Next']");
+//	By newSessionButton = By.xpath("//*[@id=\"root\"]/div[4]/div[2]/div/div/div/div/button");
+	
+	By newSessionButton = By.xpath("//button[@class=\"btn btn-primary btn-sm\"]");
+	By referenceField = By.xpath("//input[contains(@class,'form-control-grey') and @placeholder='Add Title/Reference']");
+	By enterSessionDetailsNextButton = By.xpath("//button[text()='Next']");
 	
 	By copyGuestURL = By.xpath("//div[@title='Copy guest URL']//button[@class='btn action-link-btn btn-primary']");
 	By joinSessionAgentSide = By.xpath("//span[normalize-space()='Join Session']");
 
 	By inviteSmsTab = By.xpath("//button[@id='invite-sms-tab']");
-	By smsCountryDropDown = By.xpath("//*[@id='smsInviteForm']/div[1]/div[2]/div[1]/div[1]/div/div/div/div[2]");
-	By smsCountry = By.xpath("//*[@id=\"invite-sms\"]/div/div[1]/div[2]/div/div/div/ul/li[80]/span[2]");
+//	By smsCountryDropDown = By.xpath("//*[@id='smsInviteForm']/div[1]/div[2]/div[1]/div[1]/div/div/div/div[2]");
+	By smsCountryDropDown = By.xpath("//*[@class=\"allow-dropdown separate-dial-code iti-sdc-2 intl-tel-input\"]");
+	
+	By smsCountry = By.xpath("//*[text()=\"India (भारत)\"]]");
+//	By smsCountry = By.xpath("//*[@id=\"invite-sms\"]/div/div[1]/div[2]/div/div/div/ul/li[80]/span[2]");
+	
 	By smsNumber = By.xpath("//input[@id='numberInput']");
 	By smsInviteAndJoinButton = By.xpath("//button[@id='messageActionButton']");
+	
 	By smsInviteButton = By.xpath("//div[@class='guest-invite-footer']//div[2]");
 	By smsSendLink = By.id("sendLinkSMS");
 
@@ -46,26 +53,26 @@ public class ShowMePage {
 	By inviteOtherTabCopyLinkToShare = By.xpath("//h4[normalize-space()='Copy link to share']");
 
 	By wholeShowMeScreen = By.xpath("/html/body/div[3]/div[6]/div[1]/div[2]/div/div/div/div[3]/div/div[4]");
-	By sessionTimer = By.xpath("//*[@id='meetingInfoIcon']/div[2]/button");
+	By sessionTimer = By.xpath("//*[@class='btn topbar-btn open-info-sidebar-button']");
 
-	By showMeDisconnectSession = By.id("endcallbtn");
-	By homescreenButtonSessionEnd = By
-			.xpath("/html/body/div[3]/div[4]/div[1]/div/div/div/div/form/div[2]/div[1]/button[2]");
+	By showMeDisconnectSession = By.xpath("//button[@data-testid='endCallBtn']");
+	By homescreenButtonSessionEnd = By.xpath("//button[@data-testid='homeBtn']");
+	By AgentHomeScreen_FromSessionEnd = By.xpath("//button[@data-testid='homeBtn']");
 
 	// By showMeChatButton = By.id("tabbar-chat-li");
-	By showMeChatButton = By.xpath("//*[@id='tabbar-chat-li']");
+	By showMeChatButton = By.xpath("//button[@class='call-action-btn open-sidebar-button']");
 	By showMeChatButtonSmall = By.xpath("//*[@id='languageContainer']/div/div/button");
 	By showMeChatBox = By.xpath("//*[@id='chatList']/div");
-	By showMeChatTextBox = By.id("chatMessage");
-	By showMeChatSendButton = By.xpath("//*[@id='chatForm']/div/button");
+	By showMeChatTextBox = By.xpath("//textarea[@class='swme-form-control custom-scroll-thin']");
+	By showMeChatSendButton = By.xpath("//button[@class='btn send-button']");
 	By showMeParticipants = By.xpath("//*[@id='bottom-tabbarmenu']/li[18]");
 	By showMeMuteButton = By.id("audioButton");
-	By showMeVideoButton = By.xpath("//*[@id='bottom-tabbarmenu']/li[4]");
+	By showMeVideoButton = By.xpath("//button[@data-testid='video-button']");
 
-	By showMeTakePhotoButton = By.id("savePhotoBtn");
+	By showMeTakePhotoButton = By.id("take-photo-button");
 	By showMeLivePointerButton = By.xpath("//*[@id='bottom-tabbarmenu']/li[7]/div/button");
 
-	By showMeScreenShareButton = By.xpath("/html/body/div[3]/div[5]/ul/li[5]/div/button");
+	By showMeScreenShareButton = By.xpath("//button[.//span[contains(@class,'icon-share-screen')]]");
 
 	public By showMeBottomToolBar = By.id("bottom-tabbarmenu");
 
@@ -73,36 +80,33 @@ public class ShowMePage {
 	By cannotStartVideoPopUpHeader = By.xpath("/html/body/div[3]/div[31]/div/div/div");
 	By cannotStartVideoPopUpOkButton = By.xpath("/html/body/div[3]/div[31]/div/div/div[3]/div/a[2]/div");
 	By cannotStartVideoPopUpCallSettingsbutton = By.xpath("/html/body/div[3]/div[31]/div/div/div[3]/div/a[1]/div");
-	// By showMeScreenShareIgnore =
-	// By.xpath("//*[@id='div-ui-container']/div[4]/div/div/div[2]/div[2]");
-	By showMeScreenShareIgnore = By.xpath("//*[@id='main']/div[4]/div[2]/div/div/div[2]/div[2]/button");
+	By showMeScreenShareIgnore = By.xpath("//button[normalize-space(text())='Ignore']");
 	By showMeScreenShareStopScreenShare = By.xpath("//*[@id='div-ui-container']/div[4]/div/div/div[2]/div[1]");
 
 	By showMeSuccessfulUploadToast = By.id("localUploadLogs");
 
-	By showMeShareYourScreenStopVideoPopUp = By.xpath("/html/body/div[3]/div[22]/div/div");
-	By showMeShareYourScreenStopVideoPopUpYesButton = By.xpath("/html/body/div[3]/div[22]/div/div/div[3]/button[2]");
-	By showMeShareYourScreenStopVideoPopUpNoButton = By.xpath("/html/body/div[3]/div[22]/div/div/div[3]/button[1]");
+	By showMeShareYourScreenStopVideoPopUp = By.xpath("//div[@class='modal-dialog modal-dialog-centered']");
+	By showMeShareYourScreenStopVideoPopUpYesButton = By.xpath("//button[@class='btn default-btn-primary']");
+	By showMeShareYourScreenStopVideoPopUpNoButton = By.xpath("//button[@class='btn default-btn-link']");
 
-	By showMeShareYourVideoStopScreenShare = By.xpath("/html/body/div[3]/div[13]/div/div/div[1]");
-	By showMeShareYourVideoStopScreenShareYesButton = By.xpath("/html/body/div[3]/div[13]/div/div/div[3]/button[2]");
-	By showMeShareYourVideoStopScreenShareNoButton = By.xpath("/html/body/div[3]/div[13]/div/div/div[3]/button[1]");
+	By showMeShareYourVideoStopScreenShare = By.xpath("//*[@class='modal-dialog modal-dialog-centered']");
+	By showMeShareYourVideoStopScreenShareYesButton = By.xpath("//*[@class='btn default-btn-primary']");
+	By showMeShareYourVideoStopScreenShareNoButton = By.xpath("//*[@class='btn default-btn-link']");
 
 	By showMeUploadButton = By.xpath("//*[contains(text(),'Upload')]");
-	By showMeUploadFromDeviceButton = By.xpath("//*[@id='image-drag-drop-div']/label/div[2]/div[1]/div/span");
-	By showMeUploadFromCameraButton = By.xpath("//*[@id='image-drag-drop-div']/label/div[2]/div[2]");
+	By showMeUploadFromDeviceButton = By.xpath("//button[.//span[text()='From Device']]");
+	By showMeUploadFromCameraButton = By.xpath("//button[.//span[text()='From Camera']]");
 	By showMeUploadCameraImageButton = By.xpath("//*[@id='multipleCapture']");
-	By showMeUploadNextButton = By.xpath("/html/body/div[3]/div[6]/div[2]/div[2]/div/div[3]/div[2]/div/button");
+	By showMeUploadNextButton = By.xpath("//button[contains(@class,'camera-next-btn')]//span[text()='Next']");
 	By showMeUploadMarkUpAddCaption = By.xpath("//*[@id='upload-image-caption']");
 	By showMeUploadMarkUpAddedImage = By.xpath("//*[@id='upload-image-markup']/div[4]/div[1]/div[1]/div");
 	By showMeUploadMarkUpImageXIcon = By
 			.xpath("//*[@id='upload-image-markup']/div[4]/div[1]/div[1]/div/div[2]/button/span");
 	By showMeUploadMarkUpPlusIcon = By.xpath("//*[@id='upload-image-markup']/div[4]/div[1]/div[2]/div/button");
-	By showMeUploadMarkUpUploadButton = By.xpath("//*[@id='upload-image-markup']/div[4]/div[2]/button");
-	By showMeUploadMarkUpDoneButton = By
-			.xpath("/html/body/div[3]/div[6]/div[2]/div[7]/div/div/div[3]/div[2]/div[2]/button");
+	By showMeUploadMarkUpUploadButton = By.xpath("//button[@class='btn btn-primary text-nowrap']");
+	By showMeUploadMarkUpDoneButton = By.xpath("//button[.//span[text()='Done']]");
 
-	By showMeMarkUpButton = By.xpath("//div[contains(text(),'Markup')]");
+	By showMeMarkUpButton = By.xpath("//button[.//span[text()='Markup']]");
 	By showMeMarkUpScreen = By.xpath("//*[@id='docbody']/div[2]");
 	By showMeMarkUpArrow = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[1]");
 	By showMeMarkUpRect = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[2]");
@@ -116,11 +120,11 @@ public class ShowMePage {
 	By showMeMarkUpRedoButton = By.xpath("//*[@id='docbody']/div[2]/div/ul[2]/li[2]");
 	By showMeMarkUpDisconnect = By.xpath("//*[@id='liContainer']/li[2]/button");
 
-	By showMeUploadMarkUpArrow = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[5]");
-	By showMeUploadMarkUpRect = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[6]");
-	By showMeUploadMarkUpPen = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[7]");
-	By showMeUploadMarkUpText = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[8]");
-	By showMeUploadMarkUpMask = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[9]");
+	By showMeUploadMarkUpArrow = By.xpath("//button[.//span[text()='Arrow']]");
+	By showMeUploadMarkUpRect = By.xpath("//button[.//span[text()='Rect']]");
+	By showMeUploadMarkUpPen = By.xpath("//button[.//span[text()='Draw']]");
+	By showMeUploadMarkUpText = By.xpath("//button[.//span[text()='Text']]");
+	By showMeUploadMarkUpMask = By.xpath("//button[.//span[text()='Mask']]");
 	By showMeUploadMarkUpImage = By.xpath("//*[@id='multiMarkupCanvas']");
 	By showMeUploadMarkUpDeleteButton = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[1]");
 	By showMeUploadMarkUpUndoButton = By.xpath("//*[@id='upload-image-markup']/div[3]/div/ul/li[2]");
@@ -390,7 +394,9 @@ public class ShowMePage {
 	public WebElement getHomescreenButtonSessionEnd() {
 		return driver.findElement(homescreenButtonSessionEnd);
 	}
-
+	public WebElement getHomescreenButtonAgent_AfterSessionEnd() {
+		return driver.findElement(AgentHomeScreen_FromSessionEnd);
+	}
 	public WebElement getShowMeChatButton() {
 		return driver.findElement(showMeChatButton);
 	}

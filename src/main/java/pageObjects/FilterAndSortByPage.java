@@ -10,17 +10,25 @@ import org.openqa.selenium.WebElement;
 public class FilterAndSortByPage {
 	public WebDriver driver;
 
-	By sessionFilter = By.xpath("//button[@id='session-status-filter']");
+	By sessionFilter = By.xpath("//*[@class='filter-btn-icon icon-filter-result']");
 	By sessionFilterAllOptions = By.xpath("//*[@class='dropdown-menu show']");
 	By sessionFilterOptionsAll = By.xpath("//a[normalize-space()='All']");
 	By sessionFilterOptionsActive = By.xpath("//a[normalize-space()='Active']");
 	By sessionFilterOptionsUpcoming = By.xpath("//a[normalize-space()='Upcoming']");
+	By firstSession = By.xpath("//*[@class=\"session-list-box-in\"]");
+
 	By sessionFilterOptionsClosed = By.xpath("//a[normalize-space()='Closed']");
+//	By sessionFilterOptionsClosed = By.xpath("//*[@class='btn-icon icon-close-thin']");
+	
 	By sessionFilterOptionsArchived = By.xpath("//a[normalize-space()='Archived']");
 
-	By sessionList = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]");
-	By sessionBox = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]/div");
+	// By sessionList = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]");
+	
+	By sessionList = By.xpath("//div[@data-testid='sessionCell']");
 
+	//	By sessionBox = By.xpath("//*[@id=\"session_sidebar_body\"]/div/div/div/div[1]/div");
+	By sessionBox = By.xpath("//div[@class='session-sidebar-body custom-scroll-div']");
+	
 	By sortBy = By.id("session-sorting-filter");
 	By sortByCreated = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='created']");
 	By sortByReference = By.xpath("//span[@class='dropdown-item-text'][normalize-space()='Reference']");
@@ -100,6 +108,10 @@ public class FilterAndSortByPage {
 		return driver.findElements(sessionList);
 	}
 	
+	public WebElement getFirstSession() {
+		return driver.findElement(firstSession);
+		
+	}
 	public WebElement getSessionBox() {
 		return  getSessionList().get(0).findElement(sessionBox);
 	}

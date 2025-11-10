@@ -1,9 +1,6 @@
-18:38:18.063 [main] INFO  resources.base - All Active Session list shown
-18:38:28.357 [main] INFO  resources.base - New Session button clicked
-18:38:28.596 [main] INFO  resources.base - Reference added
-18:38:28.744 [main] INFO  resources.base - 
-18:38:28.744 [main] INFO  resources.base - ***Invite Starts here***
-18:42:18.190 [main] INFO  resources.base - Logout Successful
-18:42:18.650 [main] INFO  resources.base - Window closed
-18:42:18.652 [main] INFO  resources.base - 
-18:42:18.653 [main] INFO  resources.base - ***HomeScreen Ends here***
+15:51:11.370 [main] INFO  resources.base - Uploading from Camera
+15:51:14.525 [main] INFO  resources.base - Image captured
+15:51:43.234 [main] INFO  resources.base - Markup performed
+15:51:45.815 [main] INFO  resources.base - ***Perform Image Upload from Camera ends***
+15:51:45.819 [main] INFO  resources.base - 
+15:51:45.819 [main] INFO  resources.base - ***Disconnect Session Starts here***

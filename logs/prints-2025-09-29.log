@@ -1,0 +1,7 @@
+23:09:53.118 [main] INFO  resources.base - Logout Successful
+23:09:53.766 [main] INFO  resources.base - Window closed
+23:09:53.766 [main] INFO  resources.base - 
+23:09:53.768 [main] INFO  resources.base - ***Agent Screen Ends here***
+23:16:34.400 [main] INFO  resources.base - 
+23:16:34.405 [main] INFO  resources.base - ***Agent Screen starts here***
+23:16:38.643 [main] INFO  resources.base - Capabilities {browserName: chrome, goog:chromeOptions: {args: [disable-gpu, use-fake-ui-for-media-stream, use-fake-device-for-media-s..., start-maximized, --remote-allow-origins=*], extensions: [], prefs: {navigator.mediaDevices.getDisplayMedia.video.displaySurface: window, profile.content_settings.exceptions.media_stream_camera.'https://<oursite>:443,'.setting: 1, profile.content_settings.exceptions.media_stream_mic.'https://<oursite>:443,'.setting: 1}}}

@@ -1,0 +1,8 @@
+19:17:15.556 [main] INFO  resources.base - ***Driver is initialized***
+19:17:27.868 [main] INFO  resources.base - Navigated to homepage
+19:17:27.891 [main] INFO  resources.base - Window maximized
+19:17:32.781 [main] INFO  resources.base - Login Successful
+19:17:32.781 [main] INFO  resources.base - ***Driver initialization ends***
+19:17:32.851 [main] INFO  resources.base - 
+19:17:32.851 [main] INFO  resources.base - ***Create Session***
+19:18:43.677 [main] INFO  resources.base - New Session button clicked

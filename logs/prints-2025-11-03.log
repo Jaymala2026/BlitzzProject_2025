@@ -1,0 +1,8 @@
+18:21:50.798 [main] INFO  resources.base - Key Pressed: Ctrl+A
+18:21:52.814 [main] INFO  resources.base - Key Released: Ctrl+A
+18:21:53.818 [main] INFO  resources.base - Key Pressed: Backspace
+18:21:54.827 [main] INFO  resources.base - Key Released: Backspace
+18:21:56.831 [main] INFO  resources.base - Key Pressed: Ctrl+V
+18:21:58.848 [main] INFO  resources.base - Key Released: Ctrl+V
+18:21:59.863 [main] INFO  resources.base - Key Pressed: Enter
+18:22:00.868 [main] INFO  resources.base - Key Released: Enter
