@@ -108,17 +108,17 @@ public class ShowMePage {
 
 	By showMeMarkUpButton = By.xpath("//button[.//span[text()='Markup']]");
 	By showMeMarkUpScreen = By.xpath("//*[@id='docbody']/div[2]");
-	By showMeMarkUpArrow = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[1]");
-	By showMeMarkUpRect = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[2]");
-	By showMeMarkUpPen = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[3]");
-	By showMeMarkUpText = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[4]");
-	By showMeMarkUpMask = By.xpath("//*[@id='docbody']/div[2]/div/ul[3]/li[5]");
-	By showMeMarkUpImage = By.xpath("//*[@id='outcanvas_container']/div/canvas[2]");
-	By showMeMarkUpDownload = By.xpath("//*[@id='liContainer']/li[1]");
+	By showMeMarkUpArrow = By.xpath("//button[.//span[normalize-space(text())='Arrow']]");
+	By showMeMarkUpRect = By.xpath("//button[.//span[normalize-space(text())='Rect']]");
+	By showMeMarkUpPen = By.xpath("//button[.//span[normalize-space(text())='Mask']]");
+	By showMeMarkUpText = By.xpath("//button[.//span[normalize-space(text())='Text']]");
+	By showMeMarkUpMask = By.xpath("//button[.//span[normalize-space(text())='Mask']]");
+	By showMeMarkUpImage = By.xpath("//canvas[@id='markup-outer-canvas']");
+	By showMeMarkUpDownload = By.xpath("//button[@id='save-markup-button']");
 	By showMeMarkUpDeleteButton = By.xpath("//*[@id='docbody']/div[2]/div/ul[1]/li");
 	By showMeMarkUpUndoButton = By.xpath("//*[@id='docbody']/div[2]/div/ul[2]/li[1]");
 	By showMeMarkUpRedoButton = By.xpath("//*[@id='docbody']/div[2]/div/ul[2]/li[2]");
-	By showMeMarkUpDisconnect = By.xpath("//*[@id='liContainer']/li[2]/button");
+	By showMeMarkUpDisconnect = By.xpath("//button[.//span[text()='Exit']]");
 
 	By showMeUploadMarkUpArrow = By.xpath("//button[.//span[text()='Arrow']]");
 	By showMeUploadMarkUpRect = By.xpath("//button[.//span[text()='Rect']]");

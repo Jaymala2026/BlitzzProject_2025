@@ -5,8 +5,8 @@
     <classes>
       <class name="agent.ShowMe">
         <methods>
-          <include name="disconnectSession_HomeScreen"/>
           <include name="initializeAndLogin_HomeScreen"/>
+          <include name="performMarkUpFromVideo_HomeScreen"/>
           <include name="tearDown_HomeScreen"/>
         </methods>
       </class> <!-- agent.ShowMe -->

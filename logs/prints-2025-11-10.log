@@ -1,8 +1,8 @@
-15:50:24.671 [main] INFO  resources.base - Key Pressed: Ctrl+V
-15:50:26.693 [main] INFO  resources.base - Key Released: Ctrl+V
-15:50:27.695 [main] INFO  resources.base - Key Pressed: Enter
-15:50:30.703 [main] INFO  resources.base - Key Released: Enter
-15:51:05.988 [main] INFO  resources.base - ***Perform Image Upload from Device ends***
-15:51:06.002 [main] INFO  resources.base - 
-15:51:06.002 [main] INFO  resources.base - ***Perform Image Upload from Camera starts***
-15:51:11.250 [main] INFO  resources.base - Upload button clicked
+18:32:28.467 [main] INFO  resources.base - Key Pressed: Enter
+18:32:31.479 [main] INFO  resources.base - Key Released: Enter
+18:33:06.726 [main] INFO  resources.base - ***Perform Image Upload from Device ends***
+18:33:06.744 [main] INFO  resources.base - 
+18:33:06.745 [main] INFO  resources.base - ***Perform Image Upload from Camera starts***
+18:33:11.925 [main] INFO  resources.base - Upload button clicked
+18:33:12.083 [main] INFO  resources.base - Uploading from Camera
+18:33:15.299 [main] INFO  resources.base - Image captured

@@ -434,7 +434,7 @@ public class ShowMe extends base {
 		}
 	}
 
-//	@Test(priority = 18000)
+	@Test(priority = 18000)
 	public void performMarkUpFromVideo_HomeScreen() throws InterruptedException {
 		log.info("");
 		log.info("***Perform MarkUp from Video starts here***");
